@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <style>
+        html, body, #map { height: 100%; margin: 0; padding: 0; }
+    </style>
+</head>
+<body>
+    <div id="map"></div>
+    <script>
+        const map = L.map('map').setView([25.0339, 121.5645], 15);
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            maxZoom: 19,
+            attribution: '&copy; OpenStreetMap contributors'
+        }).addTo(map);
+
+        let routeLine = null;
+        let marker = null;
+        let waypointMarkers = [];
+
+        // 小型圓點圖示，取代預設的大圖釘；顏色區分起點/終點/中繼點。
+        function makeDotIcon(color) {
+            return L.divIcon({
+                className: 'wp-dot-icon',
+                html: `<div style="width:12px;height:12px;border-radius:50%;background:${color};border:2px solid #fff;box-shadow:0 0 2px rgba(0,0,0,0.7);"></div>`,
+                iconSize: [12, 12],
+                iconAnchor: [6, 6],
+            });
+        }
+        const startIcon = makeDotIcon('#2ecc71'); // 起點：綠
+        const endIcon = makeDotIcon('#e74c3c');   // 終點：紅
+        const midIcon = makeDotIcon('#3498db');   // 中繼點：藍
+
+        // 顯示規劃出的完整路線（呼叫一次即可，路線不會在移動過程中改變）。
+        function setRoute(points) {
+            if (routeLine !== null) {
+                map.removeLayer(routeLine);
+                routeLine = null;
+            }
+            if (!points || points.length === 0) return;
+            routeLine = L.polyline(points, { color: '#3388ff', weight: 4 }).addTo(map);
+            map.fitBounds(routeLine.getBounds(), { padding: [30, 30] });
+        }
+
+        // 在起點、中繼點、終點各放一個圖示（labels 與 points 一一對應，呼叫一次即可取代舊的）。
+        function setWaypoints(points, labels) {
+            waypointMarkers.forEach(m => map.removeLayer(m));
+            waypointMarkers = [];
+            if (!points) return;
+            points.forEach((pos, i) => {
+                const label = (labels && labels[i]) ? labels[i] : `第 ${i + 1} 點`;
+                const icon = i === 0 ? startIcon : (i === points.length - 1 ? endIcon : midIcon);
+                const m = L.marker(pos, { icon })
+                    .addTo(map)
+                    .bindPopup(label);
+                waypointMarkers.push(m);
+            });
+        }
+
+        // 更新目前位置標記（移動模擬期間高頻呼叫，僅操作既有的 marker，不重新載入地圖或圖磚）。
+        function updateMarker(lat, lon) {
+            const pos = [lat, lon];
+            if (marker === null) {
+                marker = L.marker(pos).addTo(map);
+            } else {
+                marker.setLatLng(pos);
+            }
+            if (!map.getBounds().contains(pos)) {
+                map.panTo(pos);
+            }
+        }
+
+        function clearMarker() {
+            if (marker !== null) {
+                map.removeLayer(marker);
+                marker = null;
+            }
+        }
+    </script>
+</body>
+</html>

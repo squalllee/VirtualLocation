@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# PyInstaller 輸出
+build/
+dist/
+
+# macOS 資源分叉檔（OneDrive 同步殘留）
+._*
+.DS_Store
+
+# 本機個人設定
+.claude/settings.local.json
+
+# 與本專案無關的副專案
+台中皮克敏純點地圖2.0/

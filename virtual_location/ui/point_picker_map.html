@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="qrc:///qtwebchannel/qwebchannel.js"></script>
+    <style>
+        html, body, #map { height: 100%; margin: 0; padding: 0; }
+    </style>
+</head>
+<body>
+    <div id="map"></div>
+    <script>
+        const map = L.map('map').setView([24.1477, 120.6736], 13);
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            maxZoom: 19,
+            attribution: '&copy; OpenStreetMap contributors'
+        }).addTo(map);
+
+        // 與 Python 端的 QWebChannel 溝通；bridge 就緒前若已呼叫 setPoints，
+        // marker 仍會建立，只是點擊時 bridge 還是 null，此情況極短暫可忽略。
+        let bridge = null;
+        new QWebChannel(qt.webChannelTransport, (channel) => {
+            bridge = channel.objects.bridge;
+        });
+
+        let pointMarkers = [];
+
+        // 顯示指定類別/名稱底下的所有點位供使用者點選；呼叫一次即可取代舊的。
+        // 以圓點表示每個點位，滑鼠移到點位上時顯示名稱 tooltip。
+        function setPoints(points) {
+            pointMarkers.forEach(m => map.removeLayer(m));
+            pointMarkers = [];
+            if (!points || points.length === 0) return;
+            points.forEach((p) => {
+                const marker = L.circleMarker([p.lat, p.lon], {
+                    radius: 8,
+                    weight: 2,
+                    color: '#fff',
+                    fillColor: '#3388ff',
+                    fillOpacity: 0.9,
+                }).addTo(map);
+                if (p.name) {
+                    marker.bindTooltip(p.name, { direction: 'top', offset: [0, -8] });
+                }
+                marker.on('click', () => {
+                    if (bridge) bridge.pointSelected(p.lat, p.lon);
+                });
+                pointMarkers.push(marker);
+            });
+            const group = L.featureGroup(pointMarkers);
+            map.fitBounds(group.getBounds().pad(0.2));
+        }
+    </script>
+</body>
+</html>
