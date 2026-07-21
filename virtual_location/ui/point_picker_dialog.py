@@ -21,7 +21,13 @@ from PySide6.QtWidgets import (
 )
 
 from ..core.models import GeoPoint
-from ..services.points_db import PointsDatabaseError, list_categories, list_names, list_points
+from ..services.points_db import (
+    PointsDatabaseError,
+    list_areas,
+    list_categories,
+    list_names,
+    list_points,
+)
 
 _MAP_HTML_PATH = Path(__file__).parent / "point_picker_map.html"
 
@@ -50,6 +56,9 @@ class PointPickerDialog(QDialog):
         layout = QVBoxLayout(self)
 
         combo_row = QHBoxLayout()
+        combo_row.addWidget(QLabel("縣市:"))
+        self.area_combo = QComboBox()
+        combo_row.addWidget(self.area_combo, 1)
         combo_row.addWidget(QLabel("類別:"))
         self.category_combo = QComboBox()
         combo_row.addWidget(self.category_combo, 1)
@@ -58,7 +67,7 @@ class PointPickerDialog(QDialog):
         combo_row.addWidget(self.name_combo, 1)
         layout.addLayout(combo_row)
 
-        self.hint_label = QLabel("請選擇類別與名稱，再點擊地圖上的點位以選取。")
+        self.hint_label = QLabel("請選擇縣市、類別與名稱，再點擊地圖上的點位以選取。")
         layout.addWidget(self.hint_label)
 
         self.map_view = QWebEngineView()
@@ -81,17 +90,18 @@ class PointPickerDialog(QDialog):
         btn_row.addWidget(self.cancel_btn)
         layout.addLayout(btn_row)
 
+        self.area_combo.currentTextChanged.connect(self._on_area_changed)
         self.category_combo.currentTextChanged.connect(self._on_category_changed)
         self.name_combo.currentTextChanged.connect(self._on_name_changed)
 
         try:
-            categories = list_categories()
+            areas = list_areas()
         except PointsDatabaseError as exc:
             QMessageBox.warning(self, "資料庫錯誤", str(exc))
-            categories = []
-        self.category_combo.addItems(categories)
-        if categories:
-            self._on_category_changed(self.category_combo.currentText())
+            areas = []
+        self.area_combo.addItems(areas)
+        if areas:
+            self._on_area_changed(self.area_combo.currentText())
 
     # ---------- 地圖 JS 橋接 ----------
     def _on_map_load_finished(self, ok: bool) -> None:
@@ -113,13 +123,25 @@ class PointPickerDialog(QDialog):
     def _append_hint(self, text: str) -> None:
         self.hint_label.setText(text)
 
-    # ---------- 類別/名稱下拉 ----------
+    # ---------- 縣市/類別/名稱下拉 ----------
+    def _on_area_changed(self, area: str) -> None:
+        self.category_combo.blockSignals(True)
+        self.category_combo.clear()
+        if area:
+            try:
+                self.category_combo.addItems(list_categories(area))
+            except PointsDatabaseError as exc:
+                QMessageBox.warning(self, "資料庫錯誤", str(exc))
+        self.category_combo.blockSignals(False)
+        self._on_category_changed(self.category_combo.currentText())
+
     def _on_category_changed(self, category: str) -> None:
         self.name_combo.blockSignals(True)
         self.name_combo.clear()
-        if category:
+        area = self.area_combo.currentText()
+        if area and category:
             try:
-                self.name_combo.addItems(list_names(category))
+                self.name_combo.addItems(list_names(area, category))
             except PointsDatabaseError as exc:
                 QMessageBox.warning(self, "資料庫錯誤", str(exc))
         self.name_combo.blockSignals(False)
@@ -129,13 +151,14 @@ class PointPickerDialog(QDialog):
         self._refresh_points()
 
     def _refresh_points(self) -> None:
+        area = self.area_combo.currentText()
         category = self.category_combo.currentText()
         name = self.name_combo.currentText()
-        if not category or not name:
+        if not area or not category or not name:
             self._run_js("setPoints([]);")
             return
         try:
-            points = list_points(category, name)
+            points = list_points(area, category, name)
         except PointsDatabaseError as exc:
             QMessageBox.warning(self, "資料庫錯誤", str(exc))
             return

@@ -22,26 +22,35 @@ def _connect() -> sqlite3.Connection:
     return sqlite3.connect(DB_PATH)
 
 
-def list_categories() -> list[str]:
+def list_areas() -> list[str]:
     with _connect() as conn:
-        rows = conn.execute("SELECT DISTINCT category FROM points ORDER BY category").fetchall()
+        rows = conn.execute("SELECT DISTINCT Area FROM points ORDER BY Area").fetchall()
+    return [r[0] for r in rows if r[0]]
+
+
+def list_categories(area: str) -> list[str]:
+    with _connect() as conn:
+        rows = conn.execute(
+            "SELECT DISTINCT category FROM points WHERE Area = ? ORDER BY category",
+            (area,),
+        ).fetchall()
     return [r[0] for r in rows]
 
 
-def list_names(category: str) -> list[str]:
+def list_names(area: str, category: str) -> list[str]:
     with _connect() as conn:
         rows = conn.execute(
-            "SELECT DISTINCT name FROM points WHERE category = ? ORDER BY name",
-            (category,),
+            "SELECT DISTINCT name FROM points WHERE Area = ? AND category = ? ORDER BY name",
+            (area, category),
         ).fetchall()
     return [r[0] for r in rows if r[0]]
 
 
-def list_points(category: str, name: str) -> list[GeoPoint]:
-    """同一類別/名稱下可能有多個點位（例：多個「公車站」），全部回傳供地圖上逐一挑選。"""
+def list_points(area: str, category: str, name: str) -> list[GeoPoint]:
+    """同一縣市/類別/名稱下可能有多個點位（例：多個「公車站」），全部回傳供地圖上逐一挑選。"""
     with _connect() as conn:
         rows = conn.execute(
-            "SELECT lat, lon FROM points WHERE category = ? AND name = ? ORDER BY id",
-            (category, name),
+            "SELECT lat, lon FROM points WHERE Area = ? AND category = ? AND name = ? ORDER BY id",
+            (area, category, name),
         ).fetchall()
     return [GeoPoint(latitude=lat, longitude=lon) for lat, lon in rows]
