@@ -57,30 +57,35 @@ class KeyboardMoveController:
             self._thread.join(timeout=timeout)
 
     def _run(self) -> None:
+        # 連線刻意不在正常結束 / stop() 時關閉：iOS 的模擬定位通道一旦斷線，裝置就會
+        # 立刻恢復真實 GPS，因此連線的生命週期改由呼叫端（UI）跨動作持有，這裡只在
+        # 發生例外時才收尾斷線。
         try:
-            self._device.connect()
-            try:
-                while not self._stop_event.is_set():
-                    self._wake.wait()
-                    self._wake.clear()
-                    if self._stop_event.is_set():
-                        return
-                    with self._lock:
-                        direction = self._pending_direction
-                        self._pending_direction = None
-                    if direction is None:
-                        continue
-                    new_point = destination_point(self._position, _BEARINGS[direction], self._step_m)
-                    self._device.set_location(new_point)
-                    self._position = new_point
-                    if self.on_point is not None:
-                        self.on_point(new_point)
-                    # 節流到跟路線播放一樣的 tick 間隔：即使按鍵觸發得再快，移動速度也只會等於
-                    # 目前設定的步行/單車速度，方向仍可在等待期間被下一次 move() 更新成最新的。
-                    if self._stop_event.wait(self._tick_seconds):
-                        return
-            finally:
-                self._device.disconnect()
+            if not self._device.is_connected:
+                self._device.connect()
+            while not self._stop_event.is_set():
+                self._wake.wait()
+                self._wake.clear()
+                if self._stop_event.is_set():
+                    return
+                with self._lock:
+                    direction = self._pending_direction
+                    self._pending_direction = None
+                if direction is None:
+                    continue
+                new_point = destination_point(self._position, _BEARINGS[direction], self._step_m)
+                self._device.set_location(new_point)
+                self._position = new_point
+                if self.on_point is not None:
+                    self.on_point(new_point)
+                # 節流到跟路線播放一樣的 tick 間隔：即使按鍵觸發得再快，移動速度也只會等於
+                # 目前設定的步行/單車速度，方向仍可在等待期間被下一次 move() 更新成最新的。
+                if self._stop_event.wait(self._tick_seconds):
+                    return
         except Exception as exc:  # noqa: BLE001
+            try:
+                self._device.disconnect()
+            except Exception:  # noqa: BLE001
+                pass
             if self.on_error is not None:
                 self.on_error(exc)

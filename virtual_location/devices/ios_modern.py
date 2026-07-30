@@ -29,6 +29,10 @@ class IOSModernDevice(ILocationDevice):
     def info(self) -> DeviceInfo:
         return self._info
 
+    @property
+    def is_connected(self) -> bool:
+        return self._bridge is not None and self._location is not None
+
     def connect(self) -> None:
         self._bridge = AsyncBridge()
         try:

@@ -35,6 +35,11 @@ class ILocationDevice(ABC):
     def info(self) -> DeviceInfo:
         """此裝置的描述資訊。"""
 
+    @property
+    @abstractmethod
+    def is_connected(self) -> bool:
+        """是否已 connect() 且連線仍存在，供呼叫端判斷是否可重用既有連線。"""
+
     def __enter__(self) -> "ILocationDevice":
         self.connect()
         return self

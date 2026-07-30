@@ -45,22 +45,27 @@ class LocationController:
         return self._thread is not None and self._thread.is_alive()
 
     def _run(self) -> None:
+        # 連線刻意不在正常結束 / stop() 時關閉：iOS 的模擬定位通道一旦斷線，裝置就會
+        # 立刻恢復真實 GPS，因此連線的生命週期改由呼叫端（UI）跨動作持有，這裡只在
+        # 發生例外時才收尾斷線。
         try:
-            self._device.connect()
-            try:
-                for point in self._strategy.generate():
-                    if self._stop_event.is_set():
-                        return
-                    self._device.set_location(point)
-                    if self.on_point is not None:
-                        self.on_point(point)
-                    # 可中斷的等待：stop() 呼叫時能立刻醒來，不用等滿一個 tick。
-                    if self._stop_event.wait(self._tick_seconds):
-                        return
-                if self.on_finished is not None:
-                    self.on_finished()
-            finally:
-                self._device.disconnect()
+            if not self._device.is_connected:
+                self._device.connect()
+            for point in self._strategy.generate():
+                if self._stop_event.is_set():
+                    return
+                self._device.set_location(point)
+                if self.on_point is not None:
+                    self.on_point(point)
+                # 可中斷的等待：stop() 呼叫時能立刻醒來，不用等滿一個 tick。
+                if self._stop_event.wait(self._tick_seconds):
+                    return
+            if self.on_finished is not None:
+                self.on_finished()
         except Exception as exc:  # noqa: BLE001
+            try:
+                self._device.disconnect()
+            except Exception:  # noqa: BLE001
+                pass
             if self.on_error is not None:
                 self.on_error(exc)

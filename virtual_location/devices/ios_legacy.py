@@ -24,6 +24,10 @@ class IOSLegacyDevice(ILocationDevice):
     def info(self) -> DeviceInfo:
         return self._info
 
+    @property
+    def is_connected(self) -> bool:
+        return self._bridge is not None and self._lockdown is not None
+
     def connect(self) -> None:
         from pymobiledevice3.lockdown import create_using_usbmux
 

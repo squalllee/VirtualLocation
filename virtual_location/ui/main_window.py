@@ -32,6 +32,7 @@ from PySide6.QtWidgets import (
 
 from ..core.factory import DeviceFactory, UnsupportedDeviceError
 from ..core.geo_math import remaining_polyline
+from ..core.interfaces import ILocationDevice
 from ..core.models import DeviceInfo, GeoPoint
 from ..services.controller import LocationController
 from ..services.detector import UsbmuxDeviceDetector
@@ -80,6 +81,10 @@ class MainWindow(QMainWindow):
         self._map_ready = False
         self._map_pending_calls: list[str] = []
         self._dev_mode_controller: Optional[DeveloperModeSetupController] = None
+        # 跨「定位到起點」「路線播放」「鍵盤移動」共用的同一條裝置連線：iOS 的模擬定位
+        # 通道一旦斷線就會恢復真實 GPS，所以連線要一直維持到使用者按「重設定位」或關閉
+        # 程式為止，不能每個動作做完就斷線。
+        self._device: Optional[ILocationDevice] = None
         self._keyboard_controller: Optional[KeyboardMoveController] = None
         self._current_position: Optional[GeoPoint] = None  # 裝置目前的模擬定位，供鍵盤移動接續使用
         # 路線播放時最後一次落在路線上的位置；鍵盤移動偏離路線後，用它判斷當時走到哪一段，
@@ -732,7 +737,7 @@ class MainWindow(QMainWindow):
             return False
 
         try:
-            device = DeviceFactory.create(info)
+            device = self._device_for(info)
         except UnsupportedDeviceError as exc:
             QMessageBox.warning(self, "裝置不支援", str(exc))
             return False
@@ -762,6 +767,24 @@ class MainWindow(QMainWindow):
         self.locate_btn.setEnabled(True)
         self.keyboard_move_btn.setEnabled(True)
         self.status_label.setText("狀態：已停止")
+
+    # ---------- 裝置連線（跨動作共用，見 self._device 的說明） ----------
+    def _device_for(self, info: DeviceInfo) -> ILocationDevice:
+        """取得指向 info 的裝置實例；若目前持有的是別台裝置則先斷線捨棄。
+        不在此處呼叫 connect()——實際連線這種阻塞 I/O 留給背景執行緒處理。"""
+        if self._device is not None and self._device.info.udid != info.udid:
+            self._forget_device()
+        if self._device is None:
+            self._device = DeviceFactory.create(info)
+        return self._device
+
+    def _forget_device(self) -> None:
+        if self._device is not None:
+            try:
+                self._device.disconnect()
+            except Exception:  # noqa: BLE001
+                pass
+            self._device = None
 
     # ---------- 定位到起點 ----------
     # 流程與路線規劃前半相同：背景解析起點候選 → 主執行緒確認歧義 → 背景設定裝置定位。
@@ -809,15 +832,17 @@ class MainWindow(QMainWindow):
 
         def worker() -> None:
             try:
-                device = DeviceFactory.create(info)
-                with device:
-                    device.set_location(point)
+                device = self._device_for(info)
+                if not device.is_connected:
+                    device.connect()
+                device.set_location(point)
                 self._signals.point_changed.emit(point.latitude, point.longitude)
                 self._signals.locate_done.emit(
                     True,
                     f"已將 {info.name} 定位設為 ({point.latitude:.6f}, {point.longitude:.6f})。",
                 )
             except Exception as exc:  # noqa: BLE001
+                self._forget_device()
                 self._signals.locate_done.emit(False, f"設定定位失敗：{exc}")
 
         threading.Thread(target=worker, daemon=True).start()
@@ -849,11 +874,16 @@ class MainWindow(QMainWindow):
 
         def worker() -> None:
             try:
-                device = DeviceFactory.create(info)
-                with device:
-                    device.reset_location()
+                device = self._device_for(info)
+                if not device.is_connected:
+                    device.connect()
+                device.reset_location()
+                # 重設定位就是要恢復真實 GPS，因此這裡刻意斷線並捨棄，
+                # 跟其他動作「不斷線以維持模擬定位」的處理方式不同。
+                self._forget_device()
                 self._signals.reset_done.emit(True, f"已重設 {info.name} 的定位，恢復真實 GPS。")
             except Exception as exc:  # noqa: BLE001
+                self._forget_device()
                 self._signals.reset_done.emit(False, f"重設定位失敗：{exc}")
 
         threading.Thread(target=worker, daemon=True).start()
@@ -882,6 +912,9 @@ class MainWindow(QMainWindow):
         self._on_point_changed(lat, lon)
 
     def _on_error(self, message: str) -> None:
+        # 控制器發生例外時已自行斷線（見 LocationController._run），這裡把持有的
+        # 裝置實例一併捨棄，下次動作會重新建立連線。
+        self._device = None
         self._append_log(f"錯誤：{message}")
         self.status_label.setText("狀態：錯誤")
         self.start_btn.setEnabled(True)
@@ -979,7 +1012,7 @@ class MainWindow(QMainWindow):
         idx = self.device_combo.currentIndex()
         info = self._devices[idx]
         try:
-            device = DeviceFactory.create(info)
+            device = self._device_for(info)
         except UnsupportedDeviceError as exc:
             self._on_keyboard_move_error(str(exc))
             return
@@ -1018,6 +1051,8 @@ class MainWindow(QMainWindow):
 
     def _on_keyboard_move_error(self, message: str) -> None:
         # 背景執行緒的 on_error 觸發代表其 _run 已經（或即將）結束，不需要再呼叫 controller.stop()。
+        # 控制器發生例外時已自行斷線，這裡把持有的裝置實例一併捨棄。
+        self._device = None
         self._keyboard_controller = None
         self._remove_keyboard_filter()
         self.keyboard_move_btn.setText("開始鍵盤移動")
@@ -1055,4 +1090,5 @@ class MainWindow(QMainWindow):
             self._remove_keyboard_filter()
         if self._dev_mode_controller is not None:
             self._dev_mode_controller.cancel()
+        self._forget_device()
         event.accept()
