@@ -10,6 +10,7 @@ class DeviceType(Enum):
 
     IOS_MODERN = auto()   # iOS >= 17，需 RSD tunnel
     IOS_LEGACY = auto()   # iOS < 17，直接走 simulatelocation 服務
+    SIMULATED = auto()
     UNKNOWN = auto()
 
 

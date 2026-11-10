@@ -16,6 +16,8 @@ datas = [
     ("台中皮克敏純點地圖2.0/points.sqlite3", "台中皮克敏純點地圖2.0"),
 ]
 datas += collect_data_files("pymobiledevice3")
+# pytun_pmd3 載入 wintun.dll 時以 Path(__file__).parent 相對路徑定位，靜態分析收不到這個二進位資源。
+datas += collect_data_files("pytun_pmd3")
 
 a = Analysis(
     ["ui_main.py"],

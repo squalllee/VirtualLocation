@@ -116,15 +116,30 @@ class GpxRouteStrategy(IMovementStrategy):
 
         while True:
             yield emit(self.points[0])
+            route_distance = 0.0
+            next_sample_distance = step_m
+            last_sample_distance = 0.0
             for a, b in zip(self.points, self.points[1:]):
                 seg_dist = haversine_distance(a, b)
                 if seg_dist <= 0:
                     continue
                 bearing = initial_bearing(a, b)
-                traveled = step_m
-                while traveled < seg_dist:
-                    yield emit(destination_point(a, bearing, traveled))
-                    traveled += step_m
-                yield emit(b)
+                segment_end_distance = route_distance + seg_dist
+
+                # 以整條路線的累積距離取樣，而非每個 OSRM 小線段都至少送一點。
+                # 密集頂點可能相距不到一步；逐點送出會讓裝置每秒只前進幾公分，
+                # 看起來像在途中停住。跨線段保留剩餘步長，仍沿原折線插值。
+                while next_sample_distance <= segment_end_distance:
+                    distance_on_segment = next_sample_distance - route_distance
+                    if distance_on_segment > 0:
+                        yield emit(destination_point(a, bearing, distance_on_segment))
+                        last_sample_distance = next_sample_distance
+                    next_sample_distance += step_m
+
+                route_distance = segment_end_distance
+
+            # 終點不一定剛好落在固定步長上；確保最後仍會送達路線終點。
+            if route_distance - last_sample_distance > 1e-6:
+                yield emit(self.points[-1])
             if not self.loop:
                 return

@@ -7,7 +7,8 @@ import threading
 from pathlib import Path
 from typing import Callable, Optional
 
-from PySide6.QtCore import QEvent, Qt, QUrl
+from PySide6.QtCore import Qt, QUrl
+from PySide6.QtGui import QKeySequence, QShortcut
 from PySide6.QtWebEngineCore import QWebEngineSettings
 from PySide6.QtWebEngineWidgets import QWebEngineView
 from PySide6.QtWidgets import (
@@ -47,7 +48,11 @@ from .signals import AppSignals
 _TICK_SECONDS = 1.0  # 發送定位的間隔；縮短只會增加點密度，不影響實際移動所需時間。
 
 _OSRM_PROFILES = [("步行", "foot"), ("單車", "bike")]
-_DEFAULT_SPEED_KMH = {"foot": 3.0, "bike": 15.0}
+_DEFAULT_SPEED_KMH = {"foot": 3.0, "bike": 18.0}
+_START_LOCATIONS = [
+    ("家", "24.195298513888904,120.70670552296069"),
+    ("公司", "24.188839327013103,120.70848751720396"),
+]
 # 模擬 GPS 抖動幅度（公尺）：此值為長期漂移標準差，極端時最多甩到 3 倍。
 # 取自一般人手持手機的實際定位誤差（開闊環境水平誤差約 2–4 m）；
 # 單車因速度較快、震動與多路徑變化較大，取值略大於步行。
@@ -121,8 +126,7 @@ class MainWindow(QMainWindow):
 
         self.waypoints_layout = QVBoxLayout()
         plan_layout.addLayout(self.waypoints_layout)
-        self._add_waypoint_row("例：台北車站 或 25.0478,121.5170")
-        self._waypoint_rows[0]["edit"].setText("24.195298513888904, 120.70670552296069")
+        self._add_waypoint_row()
         self._add_waypoint_row("例：台北101")
 
         waypoint_btn_row = QHBoxLayout()
@@ -140,6 +144,7 @@ class MainWindow(QMainWindow):
         self.profile_combo = QComboBox()
         for label, _profile in _OSRM_PROFILES:
             self.profile_combo.addItem(label)
+        self.profile_combo.setCurrentIndex(1)
         plan_btn_row.addWidget(self.profile_combo)
         plan_btn_row.addStretch(1)
         self.plan_btn = QPushButton("規劃路線")
@@ -169,7 +174,8 @@ class MainWindow(QMainWindow):
         self.speed_spin = QDoubleSpinBox()
         self.speed_spin.setRange(0.1, 300.0)
         self.speed_spin.setDecimals(1)
-        self.speed_spin.setValue(_DEFAULT_SPEED_KMH[_OSRM_PROFILES[0][1]])
+        initial_profile = _OSRM_PROFILES[self.profile_combo.currentIndex()][1]
+        self.speed_spin.setValue(_DEFAULT_SPEED_KMH[initial_profile])
         opt_row.addWidget(self.speed_spin)
         opt_row.addStretch(1)
         layout.addLayout(opt_row)
@@ -233,13 +239,23 @@ class MainWindow(QMainWindow):
 
         label = QLabel()
         row_layout.addWidget(label)
-        edit = QLineEdit()
-        if placeholder:
-            edit.setPlaceholderText(placeholder)
-        row_layout.addWidget(edit, 1)
+        is_start = not self._waypoint_rows
+        if is_start:
+            input_widget = QComboBox()
+            input_widget.setEditable(True)
+            input_widget.setInsertPolicy(QComboBox.InsertPolicy.NoInsert)
+            for name, coordinates in _START_LOCATIONS:
+                input_widget.addItem(name, coordinates)
+            input_widget.setToolTip("可選擇家／公司，或直接輸入「緯度,經度」")
+        else:
+            input_widget = QLineEdit()
+            if placeholder:
+                input_widget.setPlaceholderText(placeholder)
+        row_layout.addWidget(input_widget, 1)
         picker_btn = QPushButton("選點")
         picker_btn.setToolTip("從點位資料庫（sqlite）選擇類別、名稱後，在地圖上點選一個點位帶回座標")
-        picker_btn.clicked.connect(lambda: self._open_point_picker(edit))
+        if isinstance(input_widget, QLineEdit):
+            picker_btn.clicked.connect(lambda: self._open_point_picker(input_widget))
         row_layout.addWidget(picker_btn)
         remove_btn = QPushButton("刪除")
         remove_btn.clicked.connect(lambda: self._remove_waypoint_row(row_widget))
@@ -250,7 +266,7 @@ class MainWindow(QMainWindow):
             {
                 "widget": row_widget,
                 "label": label,
-                "edit": edit,
+                "input": input_widget,
                 "picker_btn": picker_btn,
                 "remove_btn": remove_btn,
             }
@@ -262,6 +278,9 @@ class MainWindow(QMainWindow):
             QMessageBox.information(self, "無法刪除", "至少需要保留起點與終點兩個點。")
             return
         idx = next(i for i, r in enumerate(self._waypoint_rows) if r["widget"] is row_widget)
+        if idx == 0:
+            QMessageBox.information(self, "無法刪除", "起點需保留家／公司的下拉選項。")
+            return
         row = self._waypoint_rows.pop(idx)
         self.waypoints_layout.removeWidget(row["widget"])
         row["widget"].deleteLater()
@@ -277,8 +296,8 @@ class MainWindow(QMainWindow):
             else:
                 text = f"第 {i + 1} 點:"
             row["label"].setText(text)
-            row["remove_btn"].setEnabled(n > 2)
-            row["picker_btn"].setVisible(True)  # 起點、中繼點、終點都能從點位資料庫選取
+            row["remove_btn"].setEnabled(i > 0 and n > 2)
+            row["picker_btn"].setVisible(i > 0)
 
     def _open_point_picker(self, edit: QLineEdit) -> None:
         dialog = PointPickerDialog(self)
@@ -287,9 +306,29 @@ class MainWindow(QMainWindow):
             if point is not None:
                 edit.setText(f"{point.latitude:.6f},{point.longitude:.6f}")
 
-    @property
-    def _waypoint_edits(self) -> list[QLineEdit]:
-        return [r["edit"] for r in self._waypoint_rows]
+    def _waypoint_texts(self) -> list[str]:
+        texts: list[str] = []
+        for row in self._waypoint_rows:
+            input_widget = row["input"]
+            if isinstance(input_widget, QComboBox):
+                current_text = input_widget.currentText().strip()
+                selected_coordinates = next(
+                    (
+                        input_widget.itemData(i)
+                        for i in range(input_widget.count())
+                        if input_widget.itemText(i) == current_text
+                    ),
+                    None,
+                )
+                text = (
+                    str(selected_coordinates)
+                    if selected_coordinates is not None
+                    else current_text
+                )
+                texts.append(text.strip())
+            else:
+                texts.append(input_widget.text().strip())
+        return texts
 
     @staticmethod
     def _waypoint_prompt_label(index: int, total: int) -> str:
@@ -332,6 +371,8 @@ class MainWindow(QMainWindow):
 
         self._signals.keyboard_candidates_ready.connect(self._on_keyboard_candidates)
         self._signals.keyboard_move_error.connect(self._on_keyboard_move_error)
+        self._signals.keyboard_controller_error.connect(self._on_keyboard_controller_error)
+        self._signals.keyboard_stopped.connect(self._on_keyboard_stopped)
 
         self._signals.route_replanned.connect(self._on_route_replanned)
         self._signals.route_replan_failed.connect(self._on_route_replan_failed)
@@ -465,7 +506,7 @@ class MainWindow(QMainWindow):
     # 兩階段：先在背景依序查每個點的候選地點；地名有歧義時（例：「台中捷運公司」
     # 第一筆其實是台北捷運公司）回到主執行緒讓使用者逐一挑選，確認後才向 OSRM 規劃。
     def _plan_route(self) -> None:
-        texts = [e.text().strip() for e in self._waypoint_edits]
+        texts = self._waypoint_texts()
         if any(not t for t in texts):
             QMessageBox.warning(self, "輸入不完整", "請輸入每個點的地名或「緯度,經度」。")
             return
@@ -795,7 +836,7 @@ class MainWindow(QMainWindow):
         if self._keyboard_controller is not None:
             QMessageBox.warning(self, "鍵盤移動中", "請先按「停止鍵盤移動」再設定定位。")
             return
-        start_text = self._waypoint_edits[0].text().strip()
+        start_text = self._waypoint_texts()[0]
         if not start_text:
             QMessageBox.warning(self, "尚未輸入起點", "請先在「起點」輸入地名或「緯度,經度」。")
             return
@@ -981,7 +1022,7 @@ class MainWindow(QMainWindow):
             self._start_keyboard_move(self._current_position, "目前位置（接續上次的位置）")
             return
 
-        start_text = self._waypoint_edits[0].text().strip()
+        start_text = self._waypoint_texts()[0]
         if not start_text:
             QMessageBox.warning(self, "尚未輸入起點", "請先在「起點」輸入地名或「緯度,經度」。")
             return
@@ -1021,7 +1062,7 @@ class MainWindow(QMainWindow):
             device, speed_kmh=self.speed_spin.value(), tick_seconds=_TICK_SECONDS
         )
         controller.on_point = lambda p: self._signals.point_changed.emit(p.latitude, p.longitude)
-        controller.on_error = lambda e: self._signals.keyboard_move_error.emit(str(e))
+        controller.on_error = lambda e: self._signals.keyboard_controller_error.emit(controller, str(e))
         self._keyboard_controller = controller
         controller.start(point)
 
@@ -1038,16 +1079,34 @@ class MainWindow(QMainWindow):
 
     def _stop_keyboard_move(self) -> None:
         controller = self._keyboard_controller
-        self._keyboard_controller = None
-        if controller is not None:
-            threading.Thread(target=controller.stop, daemon=True).start()
+        if controller is None:
+            return
         self._remove_keyboard_filter()
+        self.keyboard_move_btn.setEnabled(False)
+        self.keyboard_move_btn.setText("正在停止...")
+        self.status_label.setText("狀態：正在停止鍵盤移動")
+
+        def wait_for_stop() -> None:
+            controller.stop(timeout=None)
+            self._signals.keyboard_stopped.emit(controller)
+
+        threading.Thread(target=wait_for_stop, daemon=True).start()
+
+    def _on_keyboard_stopped(self, controller: KeyboardMoveController) -> None:
+        if controller is not self._keyboard_controller:
+            return
+        self._keyboard_controller = None
         self.keyboard_move_btn.setText("開始鍵盤移動")
+        self.keyboard_move_btn.setEnabled(True)
         self.start_btn.setEnabled(True)
         self.locate_btn.setEnabled(True)
         self.reset_btn.setEnabled(True)
         self.status_label.setText("狀態：已停止鍵盤移動")
         self._append_log("鍵盤移動已停止。")
+
+    def _on_keyboard_controller_error(self, controller: KeyboardMoveController, message: str) -> None:
+        if controller is self._keyboard_controller:
+            self._on_keyboard_move_error(message)
 
     def _on_keyboard_move_error(self, message: str) -> None:
         # 背景執行緒的 on_error 觸發代表其 _run 已經（或即將）結束，不需要再呼叫 controller.stop()。
@@ -1064,20 +1123,25 @@ class MainWindow(QMainWindow):
         QMessageBox.warning(self, "鍵盤移動失敗", message)
 
     def _install_keyboard_filter(self) -> None:
-        QApplication.instance().installEventFilter(self)
+        # 使用 Qt 原生快捷鍵；全域 Python eventFilter 會包裝 WebEngine 內部
+        # QObject，在 macOS 的 PySide wrapper 建立過程可能重入並造成 SIGSEGV。
+        self._remove_keyboard_filter()
+        self._keyboard_shortcuts = []
+        for key, direction in _ARROW_KEY_DIRECTIONS.items():
+            shortcut = QShortcut(QKeySequence(key), self)
+            shortcut.setContext(Qt.ShortcutContext.WindowShortcut)
+            shortcut.activated.connect(lambda d=direction: self._move_by_shortcut(d))
+            self._keyboard_shortcuts.append(shortcut)
+
+    def _move_by_shortcut(self, direction: str) -> None:
+        if self._keyboard_controller is not None:
+            self._keyboard_controller.move(direction)
 
     def _remove_keyboard_filter(self) -> None:
-        app = QApplication.instance()
-        if app is not None:
-            app.removeEventFilter(self)
-
-    def eventFilter(self, obj, event):  # noqa: N802 (Qt 覆寫方法命名慣例)
-        if self._keyboard_controller is not None and event.type() == QEvent.Type.KeyPress:
-            direction = _ARROW_KEY_DIRECTIONS.get(event.key())
-            if direction is not None:
-                self._keyboard_controller.move(direction)
-                return True
-        return super().eventFilter(obj, event)
+        for shortcut in getattr(self, "_keyboard_shortcuts", []):
+            shortcut.setEnabled(False)
+            shortcut.deleteLater()
+        self._keyboard_shortcuts = []
 
     def _append_log(self, text: str) -> None:
         self.log_view.appendPlainText(text)

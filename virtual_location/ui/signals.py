@@ -29,6 +29,8 @@ class AppSignals(QObject):
 
     keyboard_candidates_ready = Signal(object)  # 鍵盤移動起點解析完成的候選 list[PlaceCandidate]
     keyboard_move_error = Signal(str)           # 鍵盤移動專用錯誤，跟路線播放的 error 分開避免互相干擾
+    keyboard_controller_error = Signal(object, str)
+    keyboard_stopped = Signal(object)
 
     route_replanned = Signal(object)  # 偏離路線重新規劃完成的各段路線 list[list[GeoPoint]]
     route_replan_failed = Signal(str)

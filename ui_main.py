@@ -10,7 +10,7 @@ import sys
 from PySide6.QtWidgets import QApplication
 
 # 匯入 devices 套件以觸發具體實作對工廠的註冊（裝飾器副作用）。
-import virtual_location.devices  # noqa: F401
+import virtual_location.devices  # noqa: F401   
 from virtual_location.ui.main_window import MainWindow
 
 

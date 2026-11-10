@@ -1,0 +1,389 @@
+[
+  {
+    "number": 1,
+    "name": "台北站前店",
+    "address": "台北市中正區南陽街13號",
+    "latitude": 25.0449919,
+    "longitude": 121.5162658,
+    "note": "待遊戲確認",
+    "district": "中正區"
+  },
+  {
+    "number": 2,
+    "name": "台北開封店",
+    "address": "台北市中正區開封街一段29號",
+    "latitude": 25.0460966,
+    "longitude": 121.5135125,
+    "note": "待遊戲確認",
+    "district": "中正區"
+  },
+  {
+    "number": 3,
+    "name": "台北青島店",
+    "address": "台北市中正區青島東路21-10號",
+    "latitude": 25.0434142,
+    "longitude": 121.5242219,
+    "note": "待遊戲確認",
+    "district": "中正區"
+  },
+  {
+    "number": 4,
+    "name": "台北西門町店",
+    "address": "台北市萬華區武昌街二段4號",
+    "latitude": 25.044313,
+    "longitude": 121.508425,
+    "note": "待遊戲確認",
+    "district": "萬華區"
+  },
+  {
+    "number": 5,
+    "name": "台北忠孝復興店",
+    "address": "台北市大安區忠孝東路三段302號B1",
+    "latitude": 25.041502,
+    "longitude": 121.54508,
+    "note": "待遊戲確認",
+    "district": "大安區"
+  },
+  {
+    "number": 6,
+    "name": "台北大直店",
+    "address": "台北市中山區大直街49號（地址待核）",
+    "latitude": 25.08265,
+    "longitude": 121.54628,
+    "note": "待遊戲確認",
+    "district": "中山區"
+  },
+  {
+    "number": 7,
+    "name": "台北林森北店",
+    "address": "台北市中山區林森北路438號",
+    "latitude": 25.06049,
+    "longitude": 121.52545,
+    "note": "待遊戲確認",
+    "district": "中山區"
+  },
+  {
+    "number": 8,
+    "name": "台北吳興店",
+    "address": "台北市信義區吳興街229號",
+    "latitude": 25.02763,
+    "longitude": 121.56334,
+    "note": "待遊戲確認",
+    "district": "信義區"
+  },
+  {
+    "number": 9,
+    "name": "台北南京四店",
+    "address": "台北市松山區南京東路四段133巷4弄2號",
+    "latitude": 25.05228637,
+    "longitude": 121.5550484,
+    "note": "待遊戲確認",
+    "district": "松山區"
+  },
+  {
+    "number": 10,
+    "name": "台北民生店",
+    "address": "台北市大同區民生西路159號",
+    "latitude": 25.057326,
+    "longitude": 121.517869,
+    "note": "待遊戲確認",
+    "district": "大同區"
+  },
+  {
+    "number": 11,
+    "name": "台北三井南港店",
+    "address": "台北市南港區經貿二路131號5樓",
+    "latitude": 25.059209,
+    "longitude": 121.618012,
+    "note": "待遊戲確認",
+    "district": "南港區"
+  },
+  {
+    "number": 12,
+    "name": "捷運北車店",
+    "address": "台北市中正區忠孝西路一段49號B3",
+    "latitude": 25.048243,
+    "longitude": 121.518519,
+    "note": "待遊戲確認",
+    "district": "中正區"
+  },
+  {
+    "number": 13,
+    "name": "延平店",
+    "address": "台北市大同區延平北路三段38號",
+    "latitude": 25.064583,
+    "longitude": 121.511112,
+    "note": "待遊戲確認",
+    "district": "大同區"
+  },
+  {
+    "number": 14,
+    "name": "昌吉店",
+    "address": "台北市大同區昌吉街53號",
+    "latitude": 25.064535,
+    "longitude": 121.511022,
+    "note": "待遊戲確認",
+    "district": "大同區"
+  },
+  {
+    "number": 15,
+    "name": "捷運北車2 M3出口店",
+    "address": "台北市中正區忠孝西路一段49號B1",
+    "latitude": 25.046393,
+    "longitude": 121.517613,
+    "note": "待遊戲確認",
+    "district": "中正區"
+  },
+  {
+    "number": 16,
+    "name": "金山店",
+    "address": "台北市大安區信義路二段91-4號",
+    "latitude": 25.03351,
+    "longitude": 121.52841,
+    "note": "待遊戲確認",
+    "district": "大安區"
+  },
+  {
+    "number": 17,
+    "name": "南昌店",
+    "address": "台北市中正區寧波西街83-2號",
+    "latitude": 25.030376,
+    "longitude": 121.516479,
+    "note": "待遊戲確認",
+    "district": "中正區"
+  },
+  {
+    "number": 18,
+    "name": "萬華寶興店",
+    "address": "台北市萬華區寶興街70號",
+    "latitude": 25.026413,
+    "longitude": 121.494186,
+    "note": "待遊戲確認",
+    "district": "萬華區"
+  },
+  {
+    "number": 19,
+    "name": "興隆店",
+    "address": "台北市文山區興隆路三段54-2號",
+    "latitude": 24.999863,
+    "longitude": 121.555772,
+    "note": "待遊戲確認",
+    "district": "文山區"
+  },
+  {
+    "number": 20,
+    "name": "安居店",
+    "address": "台北市大安區安居街18號",
+    "latitude": 25.021057,
+    "longitude": 121.554816,
+    "note": "待遊戲確認",
+    "district": "大安區"
+  },
+  {
+    "number": 21,
+    "name": "忠順店",
+    "address": "台北市文山區興隆路四段68-2號",
+    "latitude": 24.984759,
+    "longitude": 121.561498,
+    "note": "待遊戲確認",
+    "district": "文山區"
+  },
+  {
+    "number": 22,
+    "name": "信義永吉店",
+    "address": "台北市信義區松隆路70號",
+    "latitude": 25.0443,
+    "longitude": 121.56889,
+    "note": "待遊戲確認",
+    "district": "信義區"
+  },
+  {
+    "number": 23,
+    "name": "南港同德店",
+    "address": "台北市南港區同德路25號",
+    "latitude": 25.04525,
+    "longitude": 121.58395,
+    "note": "待遊戲確認",
+    "district": "南港區"
+  },
+  {
+    "number": 24,
+    "name": "台北南京店",
+    "address": "台北市松山區南京東路三段285號",
+    "latitude": 25.05209,
+    "longitude": 121.545616,
+    "note": "待遊戲確認",
+    "district": "松山區"
+  },
+  {
+    "number": 25,
+    "name": "南京五店",
+    "address": "台北市松山區南京東路五段66巷15號",
+    "latitude": 25.050871,
+    "longitude": 121.560804,
+    "note": "待遊戲確認",
+    "district": "松山區"
+  },
+  {
+    "number": 26,
+    "name": "松山壹號店",
+    "address": "台北市信義區松山路11號",
+    "latitude": 25.04944,
+    "longitude": 121.57891,
+    "note": "待遊戲確認",
+    "district": "信義區"
+  },
+  {
+    "number": 27,
+    "name": "台北建國店",
+    "address": "台北市大安區建國南路二段17號",
+    "latitude": 25.032604,
+    "longitude": 121.538132,
+    "note": "待遊戲確認",
+    "district": "大安區"
+  },
+  {
+    "number": 28,
+    "name": "興華店",
+    "address": "台北市南港區興華路105號",
+    "latitude": 25.056398,
+    "longitude": 121.605886,
+    "note": "待遊戲確認",
+    "district": "南港區"
+  },
+  {
+    "number": 29,
+    "name": "龍江2店",
+    "address": "台北市中山區龍江路350號",
+    "latitude": 25.0658,
+    "longitude": 121.54087,
+    "note": "待遊戲確認",
+    "district": "中山區"
+  },
+  {
+    "number": 30,
+    "name": "內湖店",
+    "address": "台北市內湖區內湖路一段285巷29號",
+    "latitude": 25.08352,
+    "longitude": 121.567,
+    "note": "待遊戲確認",
+    "district": "內湖區"
+  },
+  {
+    "number": 31,
+    "name": "內湖成功店",
+    "address": "台北市內湖區成功路四段59-1號",
+    "latitude": 25.0818,
+    "longitude": 121.59222,
+    "note": "待遊戲確認",
+    "district": "內湖區"
+  },
+  {
+    "number": 32,
+    "name": "東湖二店",
+    "address": "台北市內湖區東湖路37號",
+    "latitude": 25.06894,
+    "longitude": 121.61389,
+    "note": "待遊戲確認",
+    "district": "內湖區"
+  },
+  {
+    "number": 33,
+    "name": "康寧店",
+    "address": "台北市內湖區康寧路三段165巷6號",
+    "latitude": 25.0707,
+    "longitude": 121.61169,
+    "note": "待遊戲確認",
+    "district": "內湖區"
+  },
+  {
+    "number": 34,
+    "name": "內湖金龍店",
+    "address": "台北市內湖區金龍路56號1樓",
+    "latitude": 25.08474,
+    "longitude": 121.59332,
+    "note": "待遊戲確認",
+    "district": "內湖區"
+  },
+  {
+    "number": 35,
+    "name": "民權店",
+    "address": "台北市內湖區民權東路六段90巷2號",
+    "latitude": 25.06878,
+    "longitude": 121.58591,
+    "note": "待遊戲確認",
+    "district": "內湖區"
+  },
+  {
+    "number": 36,
+    "name": "北投中和店",
+    "address": "台北市北投區中和街280號",
+    "latitude": 25.14037,
+    "longitude": 121.50048,
+    "note": "待遊戲確認",
+    "district": "北投區"
+  },
+  {
+    "number": 37,
+    "name": "北投中央北店",
+    "address": "台北市北投區中央北路二段31號",
+    "latitude": 25.1366,
+    "longitude": 121.4957,
+    "note": "待遊戲確認",
+    "district": "北投區"
+  },
+  {
+    "number": 38,
+    "name": "新天母德行店",
+    "address": "台北市士林區德行東路123號",
+    "latitude": 25.107818,
+    "longitude": 121.528642,
+    "note": "待遊戲確認",
+    "district": "士林區"
+  },
+  {
+    "number": 39,
+    "name": "華齡店",
+    "address": "台北市士林區華齡街16號",
+    "latitude": 25.083037,
+    "longitude": 121.519564,
+    "note": "待遊戲確認",
+    "district": "士林區"
+  },
+  {
+    "number": 40,
+    "name": "大南店",
+    "address": "台北市士林區大南路309號",
+    "latitude": 25.088826,
+    "longitude": 121.518389,
+    "note": "待遊戲確認",
+    "district": "士林區"
+  },
+  {
+    "number": 41,
+    "name": "士林中正店",
+    "address": "台北市士林區中正路342號",
+    "latitude": 25.094624,
+    "longitude": 121.52189,
+    "note": "待遊戲確認",
+    "district": "士林區"
+  },
+  {
+    "number": 42,
+    "name": "南機場店",
+    "address": "台北市中正區中華路二段307巷18號",
+    "latitude": 25.03126,
+    "longitude": 121.50576,
+    "note": "待遊戲確認",
+    "district": "中正區"
+  },
+  {
+    "number": 43,
+    "name": "錦州店",
+    "address": "台北市中山區錦州街349號",
+    "latitude": 25.06045,
+    "longitude": 121.54323,
+    "note": "待遊戲確認",
+    "district": "中山區"
+  }
+]
