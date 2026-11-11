@@ -1,0 +1,4583 @@
+[
+ {
+  "number": 1,
+  "name": "台中富翁店",
+  "address": "",
+  "latitude": 24.1953998,
+  "longitude": 120.7075073,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 2,
+  "name": "台中溪上月店",
+  "address": "臺中市北屯區南興路1116號",
+  "latitude": 24.1924413,
+  "longitude": 120.7060021,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 3,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2021882,
+  "longitude": 120.7062974,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 4,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2069777,
+  "longitude": 120.7066691,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 5,
+  "name": "潭子金潭店",
+  "address": "427臺中市潭子區興華一路261號",
+  "latitude": 24.209887,
+  "longitude": 120.7032287,
+  "note": "",
+  "district": "潭子"
+ },
+ {
+  "number": 6,
+  "name": "潭子新圓通店",
+  "address": "427臺中市潭子區勝利路58號",
+  "latitude": 24.2079323,
+  "longitude": 120.7014662,
+  "note": "",
+  "district": "潭子"
+ },
+ {
+  "number": 7,
+  "name": "全家便利商店",
+  "address": "427臺中市潭子區勝利路289號",
+  "latitude": 24.2134178,
+  "longitude": 120.7003807,
+  "note": "",
+  "district": "潭子"
+ },
+ {
+  "number": 8,
+  "name": "全家潭子火車頭店",
+  "address": "臺中市潭子區中山路二段352-1號一樓",
+  "latitude": 24.2125871,
+  "longitude": 120.7058742,
+  "note": "",
+  "district": "潭子"
+ },
+ {
+  "number": 9,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2113425,
+  "longitude": 120.7073974,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 10,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2100968,
+  "longitude": 120.7115829,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 11,
+  "name": "豐原鐮村店",
+  "address": "",
+  "latitude": 24.2220195,
+  "longitude": 120.7243153,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 12,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1942364,
+  "longitude": 120.720756,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 13,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2039015,
+  "longitude": 120.7189436,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 14,
+  "name": "全家",
+  "address": "軍福十九路",
+  "latitude": 24.18006,
+  "longitude": 120.7156211,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 15,
+  "name": "台中南興園店",
+  "address": "臺中市北屯區軍福十九路538號",
+  "latitude": 24.1802992,
+  "longitude": 120.7080028,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 16,
+  "name": "台中大地店",
+  "address": "臺中市北屯區敦富一街157號",
+  "latitude": 24.1837033,
+  "longitude": 120.7076005,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 17,
+  "name": "台中紅瓦厝店",
+  "address": "臺中市北屯區南興路806號",
+  "latitude": 24.1866894,
+  "longitude": 120.7047692,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 18,
+  "name": "潭子榮興店",
+  "address": "",
+  "latitude": 24.1888146,
+  "longitude": 120.7016708,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 19,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1853729,
+  "longitude": 120.698464,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 20,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1843135,
+  "longitude": 120.6984757,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 21,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.184408,
+  "longitude": 120.6948995,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 22,
+  "name": "台中仁美店",
+  "address": "臺中市北屯區昌平東二路179號",
+  "latitude": 24.1884242,
+  "longitude": 120.687389,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 23,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1942167,
+  "longitude": 120.695382,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 24,
+  "name": "台中東豐店",
+  "address": "406臺中市北屯區豐樂路21-8號",
+  "latitude": 24.1929821,
+  "longitude": 120.6902542,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 25,
+  "name": "台中新豐樂店",
+  "address": "臺中市北屯區豐樂路7-5號",
+  "latitude": 24.1936166,
+  "longitude": 120.6849649,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 26,
+  "name": "台中四張犁店",
+  "address": "臺中市北屯區四平路475-1號",
+  "latitude": 24.191848,
+  "longitude": 120.681075,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 27,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2059397,
+  "longitude": 120.6442679,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 28,
+  "name": "023150 大雅文雅店",
+  "address": "428臺中市大雅區永和路112號",
+  "latitude": 24.2191309,
+  "longitude": 120.6411812,
+  "note": "",
+  "district": "大雅"
+ },
+ {
+  "number": 29,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2176605,
+  "longitude": 120.6487468,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 30,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2233575,
+  "longitude": 120.6478308,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 31,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2348033,
+  "longitude": 120.6362124,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 32,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2410015,
+  "longitude": 120.6299149,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 33,
+  "name": "沙鹿飛航店",
+  "address": "",
+  "latitude": 24.2574692,
+  "longitude": 120.6006789,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 34,
+  "name": "外埔皇后店",
+  "address": "",
+  "latitude": 24.3320976,
+  "longitude": 120.6557206,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 35,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.3466079,
+  "longitude": 120.6480494,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 36,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.3430904,
+  "longitude": 120.6361153,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 37,
+  "name": "大甲水源店",
+  "address": "43742臺中市大甲區水源路450號",
+  "latitude": 24.34434,
+  "longitude": 120.629241,
+  "note": "",
+  "district": "大甲"
+ },
+ {
+  "number": 38,
+  "name": "大甲台鐵店",
+  "address": "",
+  "latitude": 24.3443047,
+  "longitude": 120.626982,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 39,
+  "name": "全家便利商店",
+  "address": "臺中市大甲區大甲里13鄰蔣公路2號",
+  "latitude": 24.3446687,
+  "longitude": 120.6264372,
+  "note": "",
+  "district": "大甲"
+ },
+ {
+  "number": 40,
+  "name": "大甲甲中店",
+  "address": "43742臺中市大甲區水源路1號",
+  "latitude": 24.3423611,
+  "longitude": 120.6226741,
+  "note": "",
+  "district": "大甲"
+ },
+ {
+  "number": 41,
+  "name": "大甲甲讚店",
+  "address": "43745臺中市大甲區蔣公路173號",
+  "latitude": 24.3464416,
+  "longitude": 120.621106,
+  "note": "",
+  "district": "大甲"
+ },
+ {
+  "number": 42,
+  "name": "大甲鐵山店",
+  "address": "43755臺中市大甲區中山路一段1549號",
+  "latitude": 24.3628091,
+  "longitude": 120.6387543,
+  "note": "",
+  "district": "大甲"
+ },
+ {
+  "number": 43,
+  "name": "大甲金雁店",
+  "address": "43748臺中市大甲區信義路308號",
+  "latitude": 24.3531707,
+  "longitude": 120.6218686,
+  "note": "",
+  "district": "大甲"
+ },
+ {
+  "number": 44,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.3774663,
+  "longitude": 120.5912077,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 45,
+  "name": "大安全盈店",
+  "address": "",
+  "latitude": 24.3456877,
+  "longitude": 120.5871005,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 46,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.3104203,
+  "longitude": 120.5628076,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 47,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2910094,
+  "longitude": 120.57118,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 48,
+  "name": "清水米糕店",
+  "address": "臺中市清水區新興路119號",
+  "latitude": 24.2712417,
+  "longitude": 120.5777601,
+  "note": "",
+  "district": "清水"
+ },
+ {
+  "number": 49,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2675866,
+  "longitude": 120.5750397,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 50,
+  "name": "清水榮玉店",
+  "address": "",
+  "latitude": 24.2631861,
+  "longitude": 120.5701581,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 51,
+  "name": "沙鹿星海店",
+  "address": "臺中市沙鹿區中山路665號",
+  "latitude": 24.2561363,
+  "longitude": 120.5690343,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 52,
+  "name": "沙鹿鹿寮店",
+  "address": "",
+  "latitude": 24.2499812,
+  "longitude": 120.5660194,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 53,
+  "name": "沙鹿光榮店",
+  "address": "43341臺中市沙鹿區光華路359號",
+  "latitude": 24.2427894,
+  "longitude": 120.564998,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 54,
+  "name": "沙鹿金智店",
+  "address": "臺中市沙鹿區成功東街42 44 46號",
+  "latitude": 24.2421482,
+  "longitude": 120.5625582,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 55,
+  "name": "沙鹿人瑞店",
+  "address": "",
+  "latitude": 24.2371274,
+  "longitude": 120.564919,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 56,
+  "name": "沙鹿巨業店",
+  "address": "",
+  "latitude": 24.2379082,
+  "longitude": 120.5611103,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 57,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2364498,
+  "longitude": 120.5595891,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 58,
+  "name": "沙鹿沙田店",
+  "address": "43353臺中市沙鹿區沙田路101號",
+  "latitude": 24.2345449,
+  "longitude": 120.5585351,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 59,
+  "name": "梧棲文明店",
+  "address": "臺中市梧棲區文明街199號",
+  "latitude": 24.2396698,
+  "longitude": 120.5536052,
+  "note": "",
+  "district": "梧棲"
+ },
+ {
+  "number": 60,
+  "name": "梧棲金牌店",
+  "address": "",
+  "latitude": 24.239574,
+  "longitude": 120.5494091,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 61,
+  "name": "梧棲大庄店",
+  "address": "",
+  "latitude": 24.2461428,
+  "longitude": 120.5475941,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 62,
+  "name": "梧棲梧樂店",
+  "address": "",
+  "latitude": 24.2568859,
+  "longitude": 120.5521792,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 63,
+  "name": "清水必成店",
+  "address": "台中市清水區民和路二段196號",
+  "latitude": 24.2607388,
+  "longitude": 120.5538793,
+  "note": "",
+  "district": "清水"
+ },
+ {
+  "number": 64,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2638429,
+  "longitude": 120.5624253,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 65,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2738535,
+  "longitude": 120.5582303,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 66,
+  "name": "清水金康榔店",
+  "address": "",
+  "latitude": 24.2639605,
+  "longitude": 120.5476004,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 67,
+  "name": "梧棲海王子店",
+  "address": "",
+  "latitude": 24.2609692,
+  "longitude": 120.5371197,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 68,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2642501,
+  "longitude": 120.5334024,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 69,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2538255,
+  "longitude": 120.5298725,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 70,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2521157,
+  "longitude": 120.5367088,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 71,
+  "name": "梧棲金自由店",
+  "address": "",
+  "latitude": 24.2477386,
+  "longitude": 120.5384208,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 72,
+  "name": "全家便利商店",
+  "address": "臺中市梧棲區大村里7鄰文華街201號",
+  "latitude": 24.2461133,
+  "longitude": 120.5418614,
+  "note": "",
+  "district": "梧棲"
+ },
+ {
+  "number": 73,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2402206,
+  "longitude": 120.5283517,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 74,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2105469,
+  "longitude": 120.5242789,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 75,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.20385,
+  "longitude": 120.5231725,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 76,
+  "name": "龍井麗水店",
+  "address": "臺中市龍井區臨港路一段55號",
+  "latitude": 24.1990484,
+  "longitude": 120.5111079,
+  "note": "",
+  "district": "龍井"
+ },
+ {
+  "number": 77,
+  "name": "龍井茄投店",
+  "address": "",
+  "latitude": 24.1783794,
+  "longitude": 120.5302821,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 78,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1564714,
+  "longitude": 120.5400928,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 79,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1541452,
+  "longitude": 120.5405166,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 80,
+  "name": "大肚火車頭店",
+  "address": "43242臺中市大肚區沙田路二段771號",
+  "latitude": 24.1541753,
+  "longitude": 120.5441617,
+  "note": "",
+  "district": "大肚"
+ },
+ {
+  "number": 81,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1602203,
+  "longitude": 120.5745412,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 82,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1688907,
+  "longitude": 120.5792744,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 83,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1797528,
+  "longitude": 120.5834475,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 84,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1828063,
+  "longitude": 120.5793204,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 85,
+  "name": "龍井向漾店",
+  "address": "臺中市龍井區龍社路67號",
+  "latitude": 24.1958252,
+  "longitude": 120.5638867,
+  "note": "",
+  "district": "龍井"
+ },
+ {
+  "number": 86,
+  "name": "龍井龍勝店",
+  "address": "台中市龍井區龍社路439號",
+  "latitude": 24.2000609,
+  "longitude": 120.5629745,
+  "note": "",
+  "district": "龍井"
+ },
+ {
+  "number": 87,
+  "name": "沙鹿三鹿店",
+  "address": "臺中市沙鹿區自強路357號",
+  "latitude": 24.2066378,
+  "longitude": 120.5610372,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 88,
+  "name": "龍井沙田店",
+  "address": "43491臺中市龍井區沙田路六段187號",
+  "latitude": 24.2087016,
+  "longitude": 120.5495464,
+  "note": "",
+  "district": "龍井"
+ },
+ {
+  "number": 89,
+  "name": "龍井龍山店",
+  "address": "43447臺中市龍井區龍山街85號",
+  "latitude": 24.213317,
+  "longitude": 120.5497404,
+  "note": "",
+  "district": "龍井"
+ },
+ {
+  "number": 90,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2310674,
+  "longitude": 120.5541894,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 91,
+  "name": "沙鹿福壽一店",
+  "address": "臺中市沙鹿區沙田路45號",
+  "latitude": 24.2307755,
+  "longitude": 120.5586479,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 92,
+  "name": "沙鹿鎮南店",
+  "address": "43354臺中市沙鹿區鎮南路二段268號",
+  "latitude": 24.2247078,
+  "longitude": 120.5688464,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 93,
+  "name": "沙鹿英才店",
+  "address": "43342臺中市沙鹿區北勢東路530號",
+  "latitude": 24.2266603,
+  "longitude": 120.5754777,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 94,
+  "name": "沙鹿北勢東店",
+  "address": "43342臺中市沙鹿區北勢東路646號",
+  "latitude": 24.2291959,
+  "longitude": 120.5737389,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 95,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2279847,
+  "longitude": 120.5797342,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 96,
+  "name": "全家便利商店",
+  "address": "43349臺中市沙鹿區晉江里臺灣大道七段142號",
+  "latitude": 24.2235401,
+  "longitude": 120.5785886,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 97,
+  "name": "沙鹿東家店",
+  "address": "43342臺中市沙鹿區北勢東路411-2號",
+  "latitude": 24.2216538,
+  "longitude": 120.5782743,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 98,
+  "name": "沙鹿平等店",
+  "address": "",
+  "latitude": 24.2193667,
+  "longitude": 120.5735135,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 99,
+  "name": "沙鹿鎮平店",
+  "address": "43354臺中市沙鹿區鎮南路二段95號",
+  "latitude": 24.2195012,
+  "longitude": 120.5695458,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 100,
+  "name": "沙鹿金斗店",
+  "address": "臺中市沙鹿區南斗路29號",
+  "latitude": 24.2166724,
+  "longitude": 120.5689516,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 101,
+  "name": "沙鹿森美店",
+  "address": "臺中市沙鹿區保成路161號",
+  "latitude": 24.2116969,
+  "longitude": 120.5656885,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 102,
+  "name": "沙鹿正德店",
+  "address": "43347臺中市沙鹿區屏西路98號",
+  "latitude": 24.207118,
+  "longitude": 120.5683468,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 103,
+  "name": "沙鹿大展店",
+  "address": "43347臺中市沙鹿區自強路336號",
+  "latitude": 24.202873,
+  "longitude": 120.5677435,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 104,
+  "name": "沙鹿正英店",
+  "address": "臺中市沙鹿區正英路399號",
+  "latitude": 24.2098603,
+  "longitude": 120.5802815,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 105,
+  "name": "沙鹿弘光店",
+  "address": "43342臺中市沙鹿區北勢東路263號",
+  "latitude": 24.2153307,
+  "longitude": 120.5797658,
+  "note": "",
+  "district": "沙鹿"
+ },
+ {
+  "number": 106,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2206962,
+  "longitude": 120.6236923,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 107,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2161561,
+  "longitude": 120.6209135,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 108,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2102556,
+  "longitude": 120.6302363,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 109,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2053712,
+  "longitude": 120.6288595,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 110,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.191678,
+  "longitude": 120.6114983,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 111,
+  "name": "台中福鄰店",
+  "address": "40763臺中市西屯區西屯路三段166-25號1樓",
+  "latitude": 24.1893726,
+  "longitude": 120.6153287,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 112,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1885004,
+  "longitude": 120.6168761,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 113,
+  "name": "台中福樂店",
+  "address": "40762臺中市西屯區永福路136號",
+  "latitude": 24.1847849,
+  "longitude": 120.6211754,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 114,
+  "name": "台中福康店",
+  "address": "",
+  "latitude": 24.1842367,
+  "longitude": 120.6169157,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 115,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1829473,
+  "longitude": 120.6169814,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 116,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.178694,
+  "longitude": 120.6121006,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 117,
+  "name": "台中天保店",
+  "address": "40766臺中市西屯區中工三路214-1號",
+  "latitude": 24.1755837,
+  "longitude": 120.6175116,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 118,
+  "name": "台中工三店",
+  "address": "40766臺中市西屯區中工三路75、77號",
+  "latitude": 24.1790236,
+  "longitude": 120.6190569,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 119,
+  "name": "台中福華店",
+  "address": "40764臺中市西屯區福安路57號",
+  "latitude": 24.1806678,
+  "longitude": 120.622193,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 120,
+  "name": "七張犁店",
+  "address": "臺中市西屯區福和里2鄰安和路120之15號",
+  "latitude": 24.1769703,
+  "longitude": 120.623863,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 121,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1717476,
+  "longitude": 120.6207928,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 122,
+  "name": "台中金工店",
+  "address": "40767臺中市西屯區工業區一路98-130號",
+  "latitude": 24.1716085,
+  "longitude": 120.6128642,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 123,
+  "name": "台中新福瑞店",
+  "address": "40764臺中市西屯區福瑞街92號",
+  "latitude": 24.1878091,
+  "longitude": 120.6064508,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 124,
+  "name": "台中新福聯店",
+  "address": "40764臺中市西屯區福聯街23號",
+  "latitude": 24.1853033,
+  "longitude": 120.6076223,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 125,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1816642,
+  "longitude": 120.6017546,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 126,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1882559,
+  "longitude": 120.5925177,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 127,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1912515,
+  "longitude": 120.5905938,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 128,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1811537,
+  "longitude": 120.5874449,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 129,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1806845,
+  "longitude": 120.5892286,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 130,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1824457,
+  "longitude": 120.5905348,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 131,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1812051,
+  "longitude": 120.5931406,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 132,
+  "name": "台中新忠勇店",
+  "address": "40869臺中市南屯區忠勇路76-3號",
+  "latitude": 24.1519958,
+  "longitude": 120.6161771,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 133,
+  "name": "台中嶺南店",
+  "address": "40849臺中市南屯區五權西路三段177、179號",
+  "latitude": 24.1539858,
+  "longitude": 120.6127845,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 134,
+  "name": "台中親家店",
+  "address": "40859臺中市南屯區文山八街66、68號",
+  "latitude": 24.1496829,
+  "longitude": 120.6133226,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 135,
+  "name": "台中新文山店",
+  "address": "40858臺中市南屯區嶺東路730號",
+  "latitude": 24.1484926,
+  "longitude": 120.6120237,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 136,
+  "name": "台中金勇店",
+  "address": "40859臺中市南屯區忠勇路71-1號",
+  "latitude": 24.1454464,
+  "longitude": 120.6146699,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 137,
+  "name": "台中永春店",
+  "address": "40859臺中市南屯區永春路37號",
+  "latitude": 24.1389006,
+  "longitude": 120.6128918,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 138,
+  "name": "台中嶺東店",
+  "address": "40859臺中市南屯區永春南路125號",
+  "latitude": 24.1383832,
+  "longitude": 120.6098242,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 139,
+  "name": "台中彩虹村店",
+  "address": "",
+  "latitude": 24.1357925,
+  "longitude": 120.6101605,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 140,
+  "name": "台中建功店",
+  "address": "40851臺中市南屯區建功路107-38、107-39號",
+  "latitude": 24.1361771,
+  "longitude": 120.6068542,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 141,
+  "name": "烏日成嶺店",
+  "address": "41451臺中市烏日區學田路719號",
+  "latitude": 24.1266557,
+  "longitude": 120.6072602,
+  "note": "",
+  "district": "烏日"
+ },
+ {
+  "number": 142,
+  "name": "大肚王田店",
+  "address": "43245臺中市大肚區沙田路一段144號",
+  "latitude": 24.1191199,
+  "longitude": 120.5762998,
+  "note": "",
+  "district": "大肚"
+ },
+ {
+  "number": 143,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1121936,
+  "longitude": 120.5894043,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 144,
+  "name": "烏日高捷店",
+  "address": "臺中市烏日區三榮路二段352號",
+  "latitude": 24.1086285,
+  "longitude": 120.5971162,
+  "note": "",
+  "district": "烏日"
+ },
+ {
+  "number": 145,
+  "name": "烏日快捷店",
+  "address": "",
+  "latitude": 24.1069336,
+  "longitude": 120.6021059,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 146,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.108718,
+  "longitude": 120.6070553,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 147,
+  "name": "烏日夢幻店",
+  "address": "",
+  "latitude": 24.1132611,
+  "longitude": 120.6105347,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 148,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1096867,
+  "longitude": 120.6144387,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 149,
+  "name": "台中新高鐵店",
+  "address": "",
+  "latitude": 24.1112737,
+  "longitude": 120.6159176,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 150,
+  "name": "台中新高鐵店",
+  "address": "",
+  "latitude": 24.1113586,
+  "longitude": 120.6155574,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 151,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.117726,
+  "longitude": 120.6273466,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 152,
+  "name": "全家便利商店",
+  "address": "台中市南屯區楓樹南街358號",
+  "latitude": 24.1159286,
+  "longitude": 120.628453,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 153,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1106184,
+  "longitude": 120.6258925,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 154,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1065419,
+  "longitude": 120.6221876,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 155,
+  "name": "烏日店",
+  "address": "414臺中市烏日區公園路306號",
+  "latitude": 24.1028236,
+  "longitude": 120.6241429,
+  "note": "",
+  "district": "烏日"
+ },
+ {
+  "number": 156,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1046281,
+  "longitude": 120.6391235,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 157,
+  "name": "烏日新九德店",
+  "address": "",
+  "latitude": 24.111888,
+  "longitude": 120.6380954,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 158,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1088194,
+  "longitude": 120.6507767,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 159,
+  "name": "全家便利商店",
+  "address": "402臺中市南區福田二街336號",
+  "latitude": 24.1089605,
+  "longitude": 120.6527136,
+  "note": "",
+  "district": "南"
+ },
+ {
+  "number": 160,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1148957,
+  "longitude": 120.6519996,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 161,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1130572,
+  "longitude": 120.6590706,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 162,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1074172,
+  "longitude": 120.6687145,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 163,
+  "name": "全家便利商店",
+  "address": "412臺中市大里區永隆路209號",
+  "latitude": 24.1080057,
+  "longitude": 120.6765112,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 164,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.0981991,
+  "longitude": 120.6747159,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 165,
+  "name": "大里新興店",
+  "address": "412台中市大里區新興路47號",
+  "latitude": 24.0992683,
+  "longitude": 120.6770195,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 166,
+  "name": "大里愛心店",
+  "address": "臺中市大里區愛心路75號",
+  "latitude": 24.1020287,
+  "longitude": 120.6797704,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 167,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1006162,
+  "longitude": 120.6826829,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 168,
+  "name": "全家便利商店",
+  "address": "412台中市大里區中興路二段156號",
+  "latitude": 24.1003759,
+  "longitude": 120.6880184,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 169,
+  "name": "大里新生店",
+  "address": "41270臺中市大里區現岱路187號",
+  "latitude": 24.1036319,
+  "longitude": 120.6915147,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 170,
+  "name": "大里詠生店",
+  "address": "臺中市大里區現岱路137號",
+  "latitude": 24.1025162,
+  "longitude": 120.6907806,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 171,
+  "name": "大里新榮店",
+  "address": "41284臺中市大里區大里路65號",
+  "latitude": 24.1049135,
+  "longitude": 120.6872542,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 172,
+  "name": "大里新大益店",
+  "address": "41256臺中市大里區益民路二段35號",
+  "latitude": 24.1064495,
+  "longitude": 120.6878896,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 173,
+  "name": "全家便利商店",
+  "address": "臺中市大里區益民路二段173號",
+  "latitude": 24.1075602,
+  "longitude": 120.6842342,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 174,
+  "name": "全家便利商店",
+  "address": "臺中市大里區益民路二段280號",
+  "latitude": 24.1111063,
+  "longitude": 120.6840138,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 175,
+  "name": "大里永勝店",
+  "address": "41283臺中市大里區大明路469號",
+  "latitude": 24.1146715,
+  "longitude": 120.676,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 176,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.115001,
+  "longitude": 120.6741836,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 177,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1162398,
+  "longitude": 120.6666955,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 178,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1167146,
+  "longitude": 120.6640376,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 179,
+  "name": "台中進步店",
+  "address": "",
+  "latitude": 24.1189127,
+  "longitude": 120.6603245,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 180,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1183517,
+  "longitude": 120.6577342,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 181,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1203144,
+  "longitude": 120.6553146,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 182,
+  "name": "台中登陽店",
+  "address": "",
+  "latitude": 24.1194057,
+  "longitude": 120.6516667,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 183,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1221801,
+  "longitude": 120.6516166,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 184,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1244008,
+  "longitude": 120.6586562,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 185,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1243883,
+  "longitude": 120.6624263,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 186,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1231182,
+  "longitude": 120.6662978,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 187,
+  "name": "台中國圖館門市",
+  "address": "40246臺中市南區五權南路100號1樓",
+  "latitude": 24.1274254,
+  "longitude": 120.6700368,
+  "note": "",
+  "district": "南"
+ },
+ {
+  "number": 188,
+  "name": "台中國圖館店",
+  "address": "臺中市南區新華街169號",
+  "latitude": 24.129302,
+  "longitude": 120.6720284,
+  "note": "",
+  "district": "南"
+ },
+ {
+  "number": 189,
+  "name": "台中新學府店",
+  "address": "40252臺中市南區學府路168巷2號",
+  "latitude": 24.1292187,
+  "longitude": 120.6742193,
+  "note": "",
+  "district": "南"
+ },
+ {
+  "number": 190,
+  "name": "台中金和店",
+  "address": "402臺中市南區學府路123號",
+  "latitude": 24.1280453,
+  "longitude": 120.6744405,
+  "note": "",
+  "district": "南"
+ },
+ {
+  "number": 191,
+  "name": "台中興大店",
+  "address": "",
+  "latitude": 24.12521,
+  "longitude": 120.6750422,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 192,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1211656,
+  "longitude": 120.6732979,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 193,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1215023,
+  "longitude": 120.6788612,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 194,
+  "name": "台中金南門店",
+  "address": "40249臺中市南區南門路57號",
+  "latitude": 24.1221927,
+  "longitude": 120.6812521,
+  "note": "",
+  "district": "南"
+ },
+ {
+  "number": 195,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1155046,
+  "longitude": 120.6854904,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 196,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1133899,
+  "longitude": 120.6859868,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 197,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1093916,
+  "longitude": 120.6920111,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 198,
+  "name": "全家便利商店",
+  "address": "臺中市大里區立德里30鄰立中街9號",
+  "latitude": 24.1007271,
+  "longitude": 120.696993,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 199,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.0887208,
+  "longitude": 120.7010399,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 200,
+  "name": "全家便利商店",
+  "address": "412台中市大里區瑞城一街2號",
+  "latitude": 24.085973,
+  "longitude": 120.7017164,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 201,
+  "name": "全家便利商店",
+  "address": "412台中市大里區中興路一段109-5號",
+  "latitude": 24.0828538,
+  "longitude": 120.6973477,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 202,
+  "name": "全家便利商店草湖店",
+  "address": "413台中市大里區中興路一段2-1號",
+  "latitude": 24.0798801,
+  "longitude": 120.6986463,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 203,
+  "name": "大里塗城店",
+  "address": "412台中市大里區塗城路742號",
+  "latitude": 24.090096,
+  "longitude": 120.6978902,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 204,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.0901545,
+  "longitude": 120.6906778,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 205,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.0774153,
+  "longitude": 120.6791373,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 206,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.0719049,
+  "longitude": 120.6621511,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 207,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.0945141,
+  "longitude": 120.6468076,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 208,
+  "name": "屋日新溪南店",
+  "address": "臺中市烏日區溪南路一段659號",
+  "latitude": 24.0731454,
+  "longitude": 120.6429639,
+  "note": "",
+  "district": "烏日"
+ },
+ {
+  "number": 209,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.0599009,
+  "longitude": 120.6631449,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 210,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.0490681,
+  "longitude": 120.6758739,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 211,
+  "name": "霧峰亞洲店",
+  "address": "",
+  "latitude": 24.0445993,
+  "longitude": 120.6881644,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 212,
+  "name": "霧峰金亞洲店",
+  "address": "",
+  "latitude": 24.0492457,
+  "longitude": 120.6864908,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 213,
+  "name": "霧峰亞大醫店",
+  "address": "",
+  "latitude": 24.053715,
+  "longitude": 120.6868866,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 214,
+  "name": "霧峰金樹店",
+  "address": "413台中市霧峰區樹仁路169號",
+  "latitude": 24.0588708,
+  "longitude": 120.6965282,
+  "note": "",
+  "district": "霧峰"
+ },
+ {
+  "number": 215,
+  "name": "全家便利商店",
+  "address": "413台中市霧峰區本堂里27鄰中正路803號",
+  "latitude": 24.0620492,
+  "longitude": 120.6982851,
+  "note": "",
+  "district": "霧峰"
+ },
+ {
+  "number": 216,
+  "name": "霧峰九德店",
+  "address": "",
+  "latitude": 24.0661927,
+  "longitude": 120.6916648,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 217,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.0687751,
+  "longitude": 120.6977284,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 218,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.070399,
+  "longitude": 120.7027575,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 219,
+  "name": "霧峰新錦峰店",
+  "address": "413臺中市霧峰區錦州路331號",
+  "latitude": 24.0763188,
+  "longitude": 120.7072109,
+  "note": "",
+  "district": "霧峰"
+ },
+ {
+  "number": 220,
+  "name": "全家便利商店",
+  "address": "413台中市霧峰區吉峰路85號",
+  "latitude": 24.0745888,
+  "longitude": 120.71486,
+  "note": "",
+  "district": "霧峰"
+ },
+ {
+  "number": 221,
+  "name": "全家吉峰店",
+  "address": "",
+  "latitude": 24.0786579,
+  "longitude": 120.7185273,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 222,
+  "name": "全家大里光正店",
+  "address": "",
+  "latitude": 24.0897776,
+  "longitude": 120.7140715,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 223,
+  "name": "全家便利商店",
+  "address": "412台中市大里區塗城路291號",
+  "latitude": 24.0858078,
+  "longitude": 120.7117591,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 224,
+  "name": "全家便利商店",
+  "address": "412台中市大里區塗城路387號",
+  "latitude": 24.0866584,
+  "longitude": 120.7086526,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 225,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.0891934,
+  "longitude": 120.7096052,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 226,
+  "name": "大里金大發店",
+  "address": "台中市大里區仁化路343-1號",
+  "latitude": 24.09524,
+  "longitude": 120.7067295,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 227,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.107678,
+  "longitude": 120.7037145,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 228,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1118885,
+  "longitude": 120.7069203,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 229,
+  "name": "太平永豐店",
+  "address": "",
+  "latitude": 24.12336,
+  "longitude": 120.71189,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 230,
+  "name": "全家太平永益店",
+  "address": "411台中市太平區長億六街53-27號",
+  "latitude": 24.115731,
+  "longitude": 120.7191422,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 231,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1014403,
+  "longitude": 120.7213412,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 232,
+  "name": "全家便利商店",
+  "address": "臺中市大里區仁化里1鄰工業路96號",
+  "latitude": 24.1009001,
+  "longitude": 120.7166528,
+  "note": "",
+  "district": "大里"
+ },
+ {
+  "number": 233,
+  "name": "太平光興店",
+  "address": "411台中市太平區光興路1072號",
+  "latitude": 24.1121377,
+  "longitude": 120.7310247,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 234,
+  "name": "太平頭汴坑店",
+  "address": "411台中市太平區頭汴里2鄰長龍路二段1號",
+  "latitude": 24.123784,
+  "longitude": 120.7499251,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 235,
+  "name": "全家太平軍醫店",
+  "address": "41168台中市太平區光明里中山路二段348號",
+  "latitude": 24.1505803,
+  "longitude": 120.730458,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 236,
+  "name": "太平中華店",
+  "address": "411台中市太平區中山路二段441號",
+  "latitude": 24.1499485,
+  "longitude": 120.7275549,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 237,
+  "name": "太平育仁店",
+  "address": "411台中市太平區新平路三段146號",
+  "latitude": 24.1520077,
+  "longitude": 120.7211279,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 238,
+  "name": "太平樹孝店",
+  "address": "411臺中市太平區樹孝路109號",
+  "latitude": 24.152414,
+  "longitude": 120.7173598,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 239,
+  "name": "一中一店",
+  "address": "",
+  "latitude": 24.1541694,
+  "longitude": 120.717929,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 240,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1587067,
+  "longitude": 120.715118,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 241,
+  "name": "太平金城店",
+  "address": "41157台中市太平區新興里樹德路275號",
+  "latitude": 24.1591439,
+  "longitude": 120.7128624,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 242,
+  "name": "太平再福店",
+  "address": "41157臺中市太平區新光里振福路427號",
+  "latitude": 24.1541828,
+  "longitude": 120.7087585,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 243,
+  "name": "太平廣三店",
+  "address": "41162台中市太平區新高里廣三街33號",
+  "latitude": 24.1526131,
+  "longitude": 120.7126464,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 244,
+  "name": "太平新福店",
+  "address": "41175臺中市太平區新光里新福路308號",
+  "latitude": 24.1531068,
+  "longitude": 120.7037403,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 245,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1535602,
+  "longitude": 120.7016221,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 246,
+  "name": "全家便利商店",
+  "address": "東成路",
+  "latitude": 24.1569862,
+  "longitude": 120.7015912,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 247,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1626284,
+  "longitude": 120.7047607,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 248,
+  "name": "台中睿景店",
+  "address": "40641臺中市北屯區太原路三段849號",
+  "latitude": 24.1649098,
+  "longitude": 120.7115878,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 249,
+  "name": "台中三甲店",
+  "address": "臺中市北屯區軍福八路569號",
+  "latitude": 24.1689419,
+  "longitude": 120.7127157,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 250,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1720605,
+  "longitude": 120.7115553,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 251,
+  "name": "台中軍功店",
+  "address": "40641臺中市北屯區軍功路一段497號",
+  "latitude": 24.1725804,
+  "longitude": 120.7187036,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 252,
+  "name": "台中英皇店",
+  "address": "40642臺中市北屯區軍福十六路277號",
+  "latitude": 24.1748619,
+  "longitude": 120.7234261,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 253,
+  "name": "台中和順店",
+  "address": "40663臺中市北屯區和順路400號一樓",
+  "latitude": 24.1767646,
+  "longitude": 120.7226287,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 254,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1770449,
+  "longitude": 120.7301565,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 255,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1800893,
+  "longitude": 120.7410657,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 256,
+  "name": "台中情人店",
+  "address": "",
+  "latitude": 24.1670076,
+  "longitude": 120.7269654,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 257,
+  "name": "全家便利商店",
+  "address": "臺中市北屯區廍子里11鄰廍子路351號",
+  "latitude": 24.1703957,
+  "longitude": 120.7330902,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 258,
+  "name": "太平育賢店",
+  "address": "411臺中市太平區育賢路156號",
+  "latitude": 24.1575561,
+  "longitude": 120.7216477,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 259,
+  "name": "太平新平店",
+  "address": "411臺中市太平區新平路三段347號",
+  "latitude": 24.1555076,
+  "longitude": 120.7241862,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 260,
+  "name": "台中太順店",
+  "address": "40661台中市北屯區廍子里太順路103號",
+  "latitude": 24.158513,
+  "longitude": 120.7250282,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 261,
+  "name": "台中環太東店",
+  "address": "臺中市北屯區環太東路588號",
+  "latitude": 24.1584707,
+  "longitude": 120.7331671,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 262,
+  "name": "太平新興店",
+  "address": "411台中市太平區大興十一街207號一樓",
+  "latitude": 24.152985,
+  "longitude": 120.7285938,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 263,
+  "name": "太平普拉斯店",
+  "address": "411台中市太平區大興路127號",
+  "latitude": 24.1544636,
+  "longitude": 120.7333041,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 264,
+  "name": "太平水林店",
+  "address": "411台中市太平區中山路二段118號",
+  "latitude": 24.1485598,
+  "longitude": 120.7343759,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 265,
+  "name": "太平勤利店",
+  "address": "411台中市太平區中山路一段215巷19號",
+  "latitude": 24.1429643,
+  "longitude": 120.7328095,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 266,
+  "name": "太平新豐年店",
+  "address": "411台中市太平區大源十八街1號",
+  "latitude": 24.1420664,
+  "longitude": 120.7246337,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 267,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1365183,
+  "longitude": 120.7239878,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 268,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1306596,
+  "longitude": 120.7239122,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 269,
+  "name": "太平建興店",
+  "address": "411台中市太平區建興路266號",
+  "latitude": 24.1272972,
+  "longitude": 120.7266882,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 270,
+  "name": "永平店",
+  "address": "臺中市太平區永平路一段65號",
+  "latitude": 24.1315002,
+  "longitude": 120.718222,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 271,
+  "name": "太平建昌店",
+  "address": "411台中市太平區新平路二段82號",
+  "latitude": 24.1381974,
+  "longitude": 120.7152308,
+  "note": "",
+  "district": "太平"
+ },
+ {
+  "number": 272,
+  "name": "太平溪洲店",
+  "address": "",
+  "latitude": 24.1418351,
+  "longitude": 120.7167139,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 273,
+  "name": "全家便利商店",
+  "address": "401台中市東區十甲路262號",
+  "latitude": 24.1443972,
+  "longitude": 120.7045838,
+  "note": "",
+  "district": "東"
+ },
+ {
+  "number": 274,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.140148,
+  "longitude": 120.6972741,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 275,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1388231,
+  "longitude": 120.6972399,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 276,
+  "name": "台中長樂店",
+  "address": "40153臺中市東區樂業路342號",
+  "latitude": 24.1384483,
+  "longitude": 120.7035945,
+  "note": "",
+  "district": "東"
+ },
+ {
+  "number": 277,
+  "name": "台中東英店",
+  "address": "401台中市東區旱溪東路一段300、301號一樓",
+  "latitude": 24.1352685,
+  "longitude": 120.70103,
+  "note": "",
+  "district": "東"
+ },
+ {
+  "number": 278,
+  "name": "台中金東門店",
+  "address": "",
+  "latitude": 24.1271545,
+  "longitude": 120.6989175,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 279,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.126653,
+  "longitude": 120.6938294,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 280,
+  "name": "鳳鳴店",
+  "address": "401台中市東區大振街31號",
+  "latitude": 24.1295269,
+  "longitude": 120.6918135,
+  "note": "",
+  "district": "東"
+ },
+ {
+  "number": 281,
+  "name": "台中金礦店",
+  "address": "臺中市東區振興路46號",
+  "latitude": 24.1348263,
+  "longitude": 120.6905135,
+  "note": "",
+  "district": "東"
+ },
+ {
+  "number": 282,
+  "name": "台中金站店",
+  "address": "40144臺中市東區復興路四段147號",
+  "latitude": 24.1359323,
+  "longitude": 120.6860929,
+  "note": "",
+  "district": "東"
+ },
+ {
+  "number": 283,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1369514,
+  "longitude": 120.6864626,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 284,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1416529,
+  "longitude": 120.6873652,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 285,
+  "name": "台中金福仁店",
+  "address": "臺中市東區自由二街85號一樓",
+  "latitude": 24.144611,
+  "longitude": 120.6874865,
+  "note": "",
+  "district": "東"
+ },
+ {
+  "number": 286,
+  "name": "全家便利商店",
+  "address": "40143臺中市東區自由路三段95號",
+  "latitude": 24.1431105,
+  "longitude": 120.6890332,
+  "note": "",
+  "district": "東"
+ },
+ {
+  "number": 287,
+  "name": "台中新富台店",
+  "address": "40143臺中市東區富台東街72號1樓",
+  "latitude": 24.1445101,
+  "longitude": 120.6909573,
+  "note": "",
+  "district": "東"
+ },
+ {
+  "number": 288,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1480885,
+  "longitude": 120.6933533,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 289,
+  "name": "台中力行店",
+  "address": "40142臺中市東區力行路212號1樓",
+  "latitude": 24.1517909,
+  "longitude": 120.6926442,
+  "note": "",
+  "district": "東"
+ },
+ {
+  "number": 290,
+  "name": "台中台體大店",
+  "address": "",
+  "latitude": 24.1512436,
+  "longitude": 120.6885587,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 291,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1528168,
+  "longitude": 120.6875492,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 292,
+  "name": "台中雙利店",
+  "address": "",
+  "latitude": 24.1555801,
+  "longitude": 120.6898064,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 293,
+  "name": "台中微笑店",
+  "address": "",
+  "latitude": 24.157165,
+  "longitude": 120.6927687,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 294,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1599546,
+  "longitude": 120.6926321,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 295,
+  "name": "台中北屯店",
+  "address": "台中市北區北屯路45號",
+  "latitude": 24.1604825,
+  "longitude": 120.691818,
+  "note": "",
+  "district": "北"
+ },
+ {
+  "number": 296,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1604896,
+  "longitude": 120.691613,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 297,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1648835,
+  "longitude": 120.6902647,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 298,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1650901,
+  "longitude": 120.692453,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 299,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1676552,
+  "longitude": 120.6962673,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 300,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1717294,
+  "longitude": 120.6942095,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 301,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.172158,
+  "longitude": 120.6984973,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 302,
+  "name": "台中東光店",
+  "address": "40645臺中市北屯區東光路886號",
+  "latitude": 24.1692518,
+  "longitude": 120.7009111,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 303,
+  "name": "台中春水店",
+  "address": "臺中市北屯區南興路77號",
+  "latitude": 24.1747825,
+  "longitude": 120.7035953,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 304,
+  "name": "臺中舊社店",
+  "address": "臺中市北屯區南興三路319號",
+  "latitude": 24.1780321,
+  "longitude": 120.7023376,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 305,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1751196,
+  "longitude": 120.697048,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 306,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1747942,
+  "longitude": 120.6944932,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 307,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1766275,
+  "longitude": 120.6915087,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 308,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1823609,
+  "longitude": 120.6900132,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 309,
+  "name": "台中崇德店",
+  "address": "40674臺中市北屯區崇德路二段351號",
+  "latitude": 24.1793201,
+  "longitude": 120.6857967,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 310,
+  "name": "台中新崇河店",
+  "address": "40652臺中市北屯區熱河路三段57號",
+  "latitude": 24.1770335,
+  "longitude": 120.6881489,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 311,
+  "name": "台中熱河店",
+  "address": "40651臺中市北屯區熱河路二段164號",
+  "latitude": 24.1723966,
+  "longitude": 120.6878343,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 312,
+  "name": "台中樂樂店",
+  "address": "40651臺中市北屯區熱河路二段119號",
+  "latitude": 24.1711509,
+  "longitude": 120.6874281,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 313,
+  "name": "台中金河店",
+  "address": "406台中市北屯區河北路二段98號",
+  "latitude": 24.1714804,
+  "longitude": 120.6835472,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 314,
+  "name": "台中永定店",
+  "address": "406台中市北屯區河北路二段69號",
+  "latitude": 24.1703758,
+  "longitude": 120.6830903,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 315,
+  "name": "台中漢強店",
+  "address": "40449臺中市北區漢口路四段284-1號",
+  "latitude": 24.1668859,
+  "longitude": 120.6829916,
+  "note": "",
+  "district": "北"
+ },
+ {
+  "number": 316,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1660686,
+  "longitude": 120.6807699,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 317,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1628579,
+  "longitude": 120.6791,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 318,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.158201,
+  "longitude": 120.6803499,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 319,
+  "name": "台中嘉勝店",
+  "address": "",
+  "latitude": 24.1569743,
+  "longitude": 120.6787207,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 320,
+  "name": "台中永興店",
+  "address": "",
+  "latitude": 24.1589993,
+  "longitude": 120.6824047,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 321,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1577572,
+  "longitude": 120.6845167,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 322,
+  "name": "全家便利商店",
+  "address": "臺中市北區錦平里8鄰五權路358號",
+  "latitude": 24.1524146,
+  "longitude": 120.680877,
+  "note": "",
+  "district": "北"
+ },
+ {
+  "number": 323,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1519324,
+  "longitude": 120.6822033,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 324,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1515128,
+  "longitude": 120.6846672,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 325,
+  "name": "全家便利商店",
+  "address": "台中市北區一中街129號",
+  "latitude": 24.1508796,
+  "longitude": 120.6855831,
+  "note": "",
+  "district": "北"
+ },
+ {
+  "number": 326,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1482937,
+  "longitude": 120.6860568,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 327,
+  "name": "台中一中一店",
+  "address": "40444臺中市北區新興里一中街1號",
+  "latitude": 24.1463682,
+  "longitude": 120.6837809,
+  "note": "",
+  "district": "北"
+ },
+ {
+  "number": 328,
+  "name": "台中新公園店",
+  "address": "40046臺中市中區公園路19-2號",
+  "latitude": 24.1428112,
+  "longitude": 120.6836107,
+  "note": "",
+  "district": "中"
+ },
+ {
+  "number": 329,
+  "name": "台中鑫貴店",
+  "address": "40045臺中市中區自由路二段103號",
+  "latitude": 24.1411271,
+  "longitude": 120.683126,
+  "note": "",
+  "district": "中"
+ },
+ {
+  "number": 330,
+  "name": "台中繼成店",
+  "address": "40044臺中市中區成功路106號",
+  "latitude": 24.1400896,
+  "longitude": 120.683921,
+  "note": "",
+  "district": "中"
+ },
+ {
+  "number": 331,
+  "name": "台中成功店",
+  "address": "40044臺中市中區綠川里成功路66號",
+  "latitude": 24.1394517,
+  "longitude": 120.6847091,
+  "note": "",
+  "district": "中"
+ },
+ {
+  "number": 332,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1379372,
+  "longitude": 120.6843585,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 333,
+  "name": "台中狀元店",
+  "address": "40042臺中市中區中山路19、21號",
+  "latitude": 24.1374383,
+  "longitude": 120.6835727,
+  "note": "",
+  "district": "中"
+ },
+ {
+  "number": 334,
+  "name": "台中建民店",
+  "address": "",
+  "latitude": 24.1366587,
+  "longitude": 120.6829662,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 335,
+  "name": "台中新市府店",
+  "address": "40001臺中市中區民權路86號",
+  "latitude": 24.1388719,
+  "longitude": 120.6791031,
+  "note": "",
+  "district": "中"
+ },
+ {
+  "number": 336,
+  "name": "台中四維店",
+  "address": "40343臺中市西區三民路一段172-5號",
+  "latitude": 24.1380508,
+  "longitude": 120.6752613,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 337,
+  "name": "台中署醫店",
+  "address": "",
+  "latitude": 24.1406841,
+  "longitude": 120.6761025,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 338,
+  "name": "台中日日新店",
+  "address": "40041臺中市中區民族路216號",
+  "latitude": 24.143586,
+  "longitude": 120.6752461,
+  "note": "",
+  "district": "中"
+ },
+ {
+  "number": 339,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1443955,
+  "longitude": 120.6757759,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 340,
+  "name": "全家便利商店",
+  "address": "40041臺中市中區臺灣大道一段531號",
+  "latitude": 24.1444732,
+  "longitude": 120.6768608,
+  "note": "",
+  "district": "中"
+ },
+ {
+  "number": 341,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1458999,
+  "longitude": 120.6777356,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 342,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1464158,
+  "longitude": 120.6798524,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 343,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1495976,
+  "longitude": 120.6780499,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 344,
+  "name": "台中光大店",
+  "address": "臺中市北區公園路217號",
+  "latitude": 24.1505098,
+  "longitude": 120.6774589,
+  "note": "",
+  "district": "北"
+ },
+ {
+  "number": 345,
+  "name": "台中金可店",
+  "address": "403臺中市西區五權路205號",
+  "latitude": 24.1493732,
+  "longitude": 120.6749561,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 346,
+  "name": "台中家豐店",
+  "address": "台中市西區篤信街14號",
+  "latitude": 24.1493651,
+  "longitude": 120.6724495,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 347,
+  "name": "台中篤行店",
+  "address": "",
+  "latitude": 24.1508749,
+  "longitude": 120.6736921,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 348,
+  "name": "台中金水店",
+  "address": "臺中市北區文化街48號",
+  "latitude": 24.1522742,
+  "longitude": 120.6753093,
+  "note": "",
+  "district": "北"
+ },
+ {
+  "number": 349,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.157677,
+  "longitude": 120.6735568,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 350,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1592616,
+  "longitude": 120.6692684,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 351,
+  "name": "全家便利商店",
+  "address": "404臺中市北區中清路一段720號",
+  "latitude": 24.1690823,
+  "longitude": 120.6728253,
+  "note": "",
+  "district": "北"
+ },
+ {
+  "number": 352,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1668698,
+  "longitude": 120.6753804,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 353,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.172672,
+  "longitude": 120.6798227,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 354,
+  "name": "台中崇大店",
+  "address": "40653臺中市北屯區崇德路二段276號",
+  "latitude": 24.1756218,
+  "longitude": 120.685933,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 355,
+  "name": "台中安順東店",
+  "address": "臺中市北屯區平陽里7鄰大連路一段278之2號",
+  "latitude": 24.1765121,
+  "longitude": 120.6795855,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 356,
+  "name": "全家便利商店",
+  "address": "山西路二段",
+  "latitude": 24.1743145,
+  "longitude": 120.6763475,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 357,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1730646,
+  "longitude": 120.673989,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 358,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.178554,
+  "longitude": 120.670498,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 359,
+  "name": "台中中泰店",
+  "address": "40676臺中市北屯區中清路二段409、411號",
+  "latitude": 24.180053,
+  "longitude": 120.6670013,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 360,
+  "name": "台中大鵬店",
+  "address": "臺中市西屯區順平路152號",
+  "latitude": 24.1791611,
+  "longitude": 120.663383,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 361,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.175204,
+  "longitude": 120.6663788,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 362,
+  "name": "全家便利商店",
+  "address": "文心路三段",
+  "latitude": 24.1736894,
+  "longitude": 120.6691115,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 363,
+  "name": "台中立人店",
+  "address": "404臺中市北區北平路一段83號",
+  "latitude": 24.1717731,
+  "longitude": 120.6712338,
+  "note": "",
+  "district": "北"
+ },
+ {
+  "number": 364,
+  "name": "台中福多店",
+  "address": "臺中市北區陝西路63號",
+  "latitude": 24.1701778,
+  "longitude": 120.6681075,
+  "note": "",
+  "district": "北"
+ },
+ {
+  "number": 365,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1665887,
+  "longitude": 120.6693969,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 366,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1647199,
+  "longitude": 120.6676293,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 367,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1649062,
+  "longitude": 120.6602595,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 368,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1655366,
+  "longitude": 120.6562535,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 369,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1635792,
+  "longitude": 120.6562409,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 370,
+  "name": "水岸店",
+  "address": "403臺中市西區華美西街一段134號一樓",
+  "latitude": 24.1576483,
+  "longitude": 120.6610286,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 371,
+  "name": "台中科博館店",
+  "address": "40353臺中市西區博館路117號",
+  "latitude": 24.1565286,
+  "longitude": 120.6651769,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 372,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1550806,
+  "longitude": 120.6670219,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 373,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1538691,
+  "longitude": 120.6673006,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 374,
+  "name": "台中勤美店",
+  "address": "",
+  "latitude": 24.1531458,
+  "longitude": 120.6643512,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 375,
+  "name": "台中綠園道店",
+  "address": "40353臺中市西區健行路1049號1樓",
+  "latitude": 24.1557116,
+  "longitude": 120.6629494,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 376,
+  "name": "台中鑫美店",
+  "address": "40351臺中市西區美村路一段22號",
+  "latitude": 24.1545776,
+  "longitude": 120.6616852,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 377,
+  "name": "全家便利商店",
+  "address": "臺中市南屯區大業路1號",
+  "latitude": 24.1534543,
+  "longitude": 120.6550374,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 378,
+  "name": "金大益店",
+  "address": "403臺中市西區精誠路238號",
+  "latitude": 24.1500355,
+  "longitude": 120.6550057,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 379,
+  "name": "台中十一街店",
+  "address": "40861臺中市南屯區大墩路514號1樓",
+  "latitude": 24.1489686,
+  "longitude": 120.6500047,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 380,
+  "name": "台中墩鴻店",
+  "address": "40861臺中市南屯區大墩十一街288、290號",
+  "latitude": 24.1490203,
+  "longitude": 120.6478856,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 381,
+  "name": "台中大英店",
+  "address": "40848臺中市南屯區大業路271號",
+  "latitude": 24.153478,
+  "longitude": 120.6485254,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 382,
+  "name": "台中墩陽店",
+  "address": "40848臺中市南屯區大墩十七街119號1樓",
+  "latitude": 24.1554967,
+  "longitude": 120.6480502,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 383,
+  "name": "台中傑盛店",
+  "address": "40866臺中市南屯區大墩十一街370、372號",
+  "latitude": 24.1489778,
+  "longitude": 120.6439775,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 384,
+  "name": "台中圓滿店",
+  "address": "",
+  "latitude": 24.1460611,
+  "longitude": 120.6434919,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 385,
+  "name": "全家便利商店",
+  "address": "臺中市南屯區田心里10鄰惠文路288號",
+  "latitude": 24.1416837,
+  "longitude": 120.6427422,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 386,
+  "name": "台中田心店",
+  "address": "40864臺中市南屯區大墩六街261號",
+  "latitude": 24.1424495,
+  "longitude": 120.6475762,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 387,
+  "name": "台中敦親店",
+  "address": "40878臺中市南屯區大墩路161號",
+  "latitude": 24.1408631,
+  "longitude": 120.6495506,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 388,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1439814,
+  "longitude": 120.6528324,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 389,
+  "name": "高昇店",
+  "address": "403臺中市西區華美街149之1號",
+  "latitude": 24.1453536,
+  "longitude": 120.6587326,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 390,
+  "name": "全家便利商店",
+  "address": "臺中市西區向上北路192號",
+  "latitude": 24.1479788,
+  "longitude": 120.6608339,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 391,
+  "name": "台中美美店",
+  "address": "臺中市西區美村路一段177號",
+  "latitude": 24.1505178,
+  "longitude": 120.6618723,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 392,
+  "name": "市民店",
+  "address": "臺中市西區公正路103號",
+  "latitude": 24.1489181,
+  "longitude": 120.6629221,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 393,
+  "name": "向上店",
+  "address": "403臺中市西區向上路一段36號",
+  "latitude": 24.1468417,
+  "longitude": 120.6667578,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 394,
+  "name": "台中後龍店",
+  "address": "403010臺中市西區後龍街58號、民權路302號",
+  "latitude": 24.1474228,
+  "longitude": 120.6700392,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 395,
+  "name": "台中師院店",
+  "address": "403251臺中市西區民權路189號",
+  "latitude": 24.1456799,
+  "longitude": 120.6706914,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 396,
+  "name": "台中金五廊店",
+  "address": "臺中市西區五廊街6號",
+  "latitude": 24.1420386,
+  "longitude": 120.6706196,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 397,
+  "name": "全球店",
+  "address": "403臺中市西區中華路一段1之59號",
+  "latitude": 24.1413836,
+  "longitude": 120.6725336,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 398,
+  "name": "台中樂群店",
+  "address": "40344臺中市西區樂群街61-4號",
+  "latitude": 24.13813,
+  "longitude": 120.6716082,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 399,
+  "name": "公民店",
+  "address": "403臺中市西區五權路2之139號",
+  "latitude": 24.1372333,
+  "longitude": 120.6657985,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 400,
+  "name": "台中正點店",
+  "address": "403臺中市西區三民路一段46號",
+  "latitude": 24.1303041,
+  "longitude": 120.6675438,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 401,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1309091,
+  "longitude": 120.6617513,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 402,
+  "name": "新美村店",
+  "address": "403011臺中市西區美村路一段610號1樓",
+  "latitude": 24.137214,
+  "longitude": 120.6615467,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 403,
+  "name": "五權五店",
+  "address": "403029臺中市西區五權五街143號一樓",
+  "latitude": 24.1364277,
+  "longitude": 120.6594178,
+  "note": "",
+  "district": "西"
+ },
+ {
+  "number": 404,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1341999,
+  "longitude": 120.6563749,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 405,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1367536,
+  "longitude": 120.6531246,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 406,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1361168,
+  "longitude": 120.6514978,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 407,
+  "name": "台中大鼎店",
+  "address": "40854臺中市南屯區大墩南路332、336號1樓",
+  "latitude": 24.1321948,
+  "longitude": 120.650133,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 408,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1332131,
+  "longitude": 120.6412028,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 409,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1412611,
+  "longitude": 120.636367,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 410,
+  "name": "台中風華店",
+  "address": "40874臺中市南屯區河南路四段692號",
+  "latitude": 24.1448012,
+  "longitude": 120.6389575,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 411,
+  "name": "台中大河店",
+  "address": "40874臺中市南屯區大墩十一街642號",
+  "latitude": 24.148903,
+  "longitude": 120.6375242,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 412,
+  "name": "台中惠中店",
+  "address": "40867臺中市南屯區惠中路三段46號",
+  "latitude": 24.1486026,
+  "longitude": 120.6403661,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 413,
+  "name": "全家便利商店",
+  "address": "臺中市南屯區河南路四段326號",
+  "latitude": 24.1535124,
+  "longitude": 120.6366263,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 414,
+  "name": "台中黎明店",
+  "address": "40841臺中市南屯區黎明路二段406號",
+  "latitude": 24.1515445,
+  "longitude": 120.6353475,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 415,
+  "name": "台中惠春店",
+  "address": "40844臺中市南屯區公益路二段631號",
+  "latitude": 24.1507587,
+  "longitude": 120.6335479,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 416,
+  "name": "台中花市店",
+  "address": "臺中市南屯區永春東七路833號",
+  "latitude": 24.1484365,
+  "longitude": 120.6335081,
+  "note": "",
+  "district": "南屯"
+ },
+ {
+  "number": 417,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1407717,
+  "longitude": 120.6261224,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 418,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1598692,
+  "longitude": 120.6266923,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 419,
+  "name": "台中民主店",
+  "address": "40757臺中市西屯區黎明路二段779號",
+  "latitude": 24.1634856,
+  "longitude": 120.6338801,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 420,
+  "name": "台中朝富店",
+  "address": "40757臺中市西屯區朝富路176號",
+  "latitude": 24.1644216,
+  "longitude": 120.6359201,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 421,
+  "name": "台中朝貴店",
+  "address": "40755臺中市西屯區朝馬路141號",
+  "latitude": 24.1693968,
+  "longitude": 120.6349163,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 422,
+  "name": "台中登峰店",
+  "address": "40757臺中市西屯區臺灣大道三段660號",
+  "latitude": 24.1705844,
+  "longitude": 120.6377672,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 423,
+  "name": "台中皇居店",
+  "address": "",
+  "latitude": 24.1694401,
+  "longitude": 120.6393537,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 424,
+  "name": "全家便利商店",
+  "address": "407臺中市西屯區上仁街102號",
+  "latitude": 24.1709684,
+  "longitude": 120.6415463,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 425,
+  "name": "台中儷晶店",
+  "address": "40745臺中市西屯區青海路二段153號",
+  "latitude": 24.1689006,
+  "longitude": 120.646702,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 426,
+  "name": "台中三越店",
+  "address": "40756臺中市西屯區臺灣大道三段328號",
+  "latitude": 24.1660509,
+  "longitude": 120.6440992,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 427,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1597985,
+  "longitude": 120.6495281,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 428,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1621965,
+  "longitude": 120.6545994,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 429,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1637187,
+  "longitude": 120.6514746,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 430,
+  "name": "台中豐盛店",
+  "address": "40749臺中市西屯區西屯路二段126-13號",
+  "latitude": 24.1669348,
+  "longitude": 120.6514992,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 431,
+  "name": "台中新惠來店",
+  "address": "40749臺中市西屯區櫻花路129號",
+  "latitude": 24.171183,
+  "longitude": 120.6501935,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 432,
+  "name": "台中惠慶店",
+  "address": "40744臺中市西屯區河南路二段301巷76號",
+  "latitude": 24.1717684,
+  "longitude": 120.6484676,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 433,
+  "name": "台中八寶店",
+  "address": "40749臺中市西屯區寶慶街42-1號",
+  "latitude": 24.1716471,
+  "longitude": 120.6472078,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 434,
+  "name": "台中陽光店",
+  "address": "臺中市西屯區逢甲里11鄰西屯路二段258之21號",
+  "latitude": 24.1719471,
+  "longitude": 120.6462577,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 435,
+  "name": "台中河南店",
+  "address": "40744臺中市西屯區河南路二段325號",
+  "latitude": 24.1728191,
+  "longitude": 120.6463666,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 436,
+  "name": "台中至尊店",
+  "address": "40749臺中市西屯區西屯路二段268-12號",
+  "latitude": 24.1742252,
+  "longitude": 120.6445616,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 437,
+  "name": "台中文華店",
+  "address": "40742臺中市西屯區文華路3-3號",
+  "latitude": 24.1753862,
+  "longitude": 120.6448036,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 438,
+  "name": "台中金福星店",
+  "address": "40743臺中市西屯區福星路601號",
+  "latitude": 24.1753041,
+  "longitude": 120.6464897,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 439,
+  "name": "台中金航發店",
+  "address": "40742臺中市西屯區逢大路5號",
+  "latitude": 24.1762173,
+  "longitude": 120.6502654,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 440,
+  "name": "台中福氣店",
+  "address": "40742臺中市西屯區文華路105-10號",
+  "latitude": 24.1791792,
+  "longitude": 120.6463425,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 441,
+  "name": "台中新福滿店",
+  "address": "407033臺中市西屯區福星路349號1樓",
+  "latitude": 24.1805916,
+  "longitude": 120.6452041,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 442,
+  "name": "台中金逢甲店",
+  "address": "407033臺中市西屯區逢甲路98號1樓",
+  "latitude": 24.1787366,
+  "longitude": 120.6438172,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 443,
+  "name": "台中至真店",
+  "address": "40742臺中市西屯區至善路236號",
+  "latitude": 24.1777916,
+  "longitude": 120.6434843,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 444,
+  "name": "台中至善店",
+  "address": "40745臺中市西屯區至善路105號",
+  "latitude": 24.1754251,
+  "longitude": 120.6423044,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 445,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1714574,
+  "longitude": 120.6399421,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 446,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1771861,
+  "longitude": 120.6384176,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 447,
+  "name": "全家便利商店",
+  "address": "40747臺中市西屯區西屯路二段297-16號",
+  "latitude": 24.1787795,
+  "longitude": 120.6406759,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 448,
+  "name": "台中漢翔店",
+  "address": "407010臺中市西屯區漢翔路295號1樓",
+  "latitude": 24.1849002,
+  "longitude": 120.6397113,
+  "note": "",
+  "district": "西屯"
+ },
+ {
+  "number": 449,
+  "name": "台中敦化店",
+  "address": "臺中市北屯區敦化路一段573號",
+  "latitude": 24.1865689,
+  "longitude": 120.6662932,
+  "note": "",
+  "district": "北屯"
+ },
+ {
+  "number": 450,
+  "name": "台中中清二店",
+  "address": "",
+  "latitude": 24.1907499,
+  "longitude": 120.6613237,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 451,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1974365,
+  "longitude": 120.6599772,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 452,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.1981901,
+  "longitude": 120.6614739,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 453,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2056959,
+  "longitude": 120.6795263,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 454,
+  "name": "大雅有春店",
+  "address": "臺中市大雅區雅潭路四段296號",
+  "latitude": 24.2196912,
+  "longitude": 120.6624237,
+  "note": "",
+  "district": "大雅"
+ },
+ {
+  "number": 455,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2270656,
+  "longitude": 120.6557983,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 456,
+  "name": "大雅金好神店",
+  "address": "臺中市大雅區神林路一段142號",
+  "latitude": 24.2340071,
+  "longitude": 120.65464,
+  "note": "",
+  "district": "大雅"
+ },
+ {
+  "number": 457,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2346969,
+  "longitude": 120.6659773,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 458,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2379693,
+  "longitude": 120.6700301,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 459,
+  "name": "神岡工業店",
+  "address": "臺中市神岡區中山路1120-2號",
+  "latitude": 24.2562399,
+  "longitude": 120.6715145,
+  "note": "",
+  "district": "神岡"
+ },
+ {
+  "number": 460,
+  "name": "全家便利商店",
+  "address": "臺中市神岡區文昌街380號",
+  "latitude": 24.2507521,
+  "longitude": 120.6802155,
+  "note": "",
+  "district": "神岡"
+ },
+ {
+  "number": 461,
+  "name": "后里旺安店",
+  "address": "",
+  "latitude": 24.3052367,
+  "longitude": 120.7096142,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 462,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.3039341,
+  "longitude": 120.7125002,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 463,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.3092587,
+  "longitude": 120.7262524,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 464,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.260619,
+  "longitude": 120.7162653,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 465,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2568138,
+  "longitude": 120.7221606,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 466,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2558553,
+  "longitude": 120.7267683,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 467,
+  "name": "豐原豐富店",
+  "address": "",
+  "latitude": 24.2555725,
+  "longitude": 120.7334824,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 468,
+  "name": "豐原騰偉店",
+  "address": "",
+  "latitude": 24.2514092,
+  "longitude": 120.7330872,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 469,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2478491,
+  "longitude": 120.7300064,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 470,
+  "name": "全家便利商店",
+  "address": "臺中市豐原區中陽里16鄰自立街16號",
+  "latitude": 24.2496461,
+  "longitude": 120.7270485,
+  "note": "",
+  "district": "豐原"
+ },
+ {
+  "number": 471,
+  "name": "豐原台鐵店",
+  "address": "",
+  "latitude": 24.2548477,
+  "longitude": 120.723854,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 472,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2497488,
+  "longitude": 120.7189272,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 473,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2464788,
+  "longitude": 120.7113543,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 474,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2463434,
+  "longitude": 120.7051134,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 475,
+  "name": "豐原葫蘆墩店",
+  "address": "",
+  "latitude": 24.2490427,
+  "longitude": 120.7019048,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 476,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2465284,
+  "longitude": 120.699047,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 477,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2436827,
+  "longitude": 120.6826608,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 478,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2464388,
+  "longitude": 120.6853965,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 479,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2227518,
+  "longitude": 120.6923508,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 480,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2244259,
+  "longitude": 120.6946825,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 481,
+  "name": "全家",
+  "address": "",
+  "latitude": 24.2182265,
+  "longitude": 120.6935915,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 482,
+  "name": "潭子新大茂店",
+  "address": "臺中市潭子區雅豐街85號",
+  "latitude": 24.2184746,
+  "longitude": 120.6934404,
+  "note": "",
+  "district": "潭子"
+ },
+ {
+  "number": 483,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2197666,
+  "longitude": 120.7022273,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 484,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.223925,
+  "longitude": 120.7056498,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 485,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2296838,
+  "longitude": 120.7131574,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 486,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2394661,
+  "longitude": 120.7045823,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 487,
+  "name": "豐原豐南店",
+  "address": "",
+  "latitude": 24.2394417,
+  "longitude": 120.715507,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 488,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2381809,
+  "longitude": 120.722584,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 489,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2408773,
+  "longitude": 120.7250074,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 490,
+  "name": "豐原綠山店",
+  "address": "420台中市豐原區南陽路60號",
+  "latitude": 24.2420196,
+  "longitude": 120.7322556,
+  "note": "",
+  "district": "豐原"
+ },
+ {
+  "number": 491,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2468103,
+  "longitude": 120.7347039,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 492,
+  "name": "新水源店",
+  "address": "",
+  "latitude": 24.255251,
+  "longitude": 120.7450221,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 493,
+  "name": "豐原真樂店",
+  "address": "",
+  "latitude": 24.2716048,
+  "longitude": 120.7520433,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 494,
+  "name": "全家便利商店",
+  "address": "422臺中市石岡區明德路179號",
+  "latitude": 24.2744992,
+  "longitude": 120.7740341,
+  "note": "",
+  "district": "石岡"
+ },
+ {
+  "number": 495,
+  "name": "全家便利商店",
+  "address": "422臺中市石岡區豐勢路1103號",
+  "latitude": 24.2763274,
+  "longitude": 120.7770342,
+  "note": "",
+  "district": "石岡"
+ },
+ {
+  "number": 496,
+  "name": "石岡金萬仙店",
+  "address": "臺中市石岡區豐勢路829號",
+  "latitude": 24.2726678,
+  "longitude": 120.7911697,
+  "note": "",
+  "district": "石岡"
+ },
+ {
+  "number": 497,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2491778,
+  "longitude": 120.8094299,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 498,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2414961,
+  "longitude": 120.8085313,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 499,
+  "name": "東勢勢林店",
+  "address": "423台中市東勢區勢林街230號",
+  "latitude": 24.2603317,
+  "longitude": 120.8280952,
+  "note": "",
+  "district": "東勢"
+ },
+ {
+  "number": 500,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.256952,
+  "longitude": 120.828613,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 501,
+  "name": "全家",
+  "address": "臺中市東勢區三民路108號",
+  "latitude": 24.2537863,
+  "longitude": 120.8306041,
+  "note": "",
+  "district": "東勢"
+ },
+ {
+  "number": 502,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2517446,
+  "longitude": 120.8299195,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 503,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2510633,
+  "longitude": 120.8338165,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 504,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2464167,
+  "longitude": 120.8320007,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 505,
+  "name": "東勢東坑店",
+  "address": "423台中市東勢區東坑路377號",
+  "latitude": 24.2449811,
+  "longitude": 120.8404982,
+  "note": "",
+  "district": "東勢"
+ },
+ {
+  "number": 506,
+  "name": "全家便利商店",
+  "address": "",
+  "latitude": 24.2194294,
+  "longitude": 120.8368869,
+  "note": "",
+  "district": ""
+ },
+ {
+  "number": 507,
+  "name": "和平農會店",
+  "address": "424臺中市和平區東關路三段235-2號",
+  "latitude": 24.1736474,
+  "longitude": 120.8791717,
+  "note": "",
+  "district": "和平"
+ },
+ {
+  "number": 508,
+  "name": "和平新谷關店",
+  "address": "42444臺中市和平區東關路一段127-5號",
+  "latitude": 24.2029493,
+  "longitude": 121.0057698,
+  "note": "",
+  "district": "和平"
+ },
+ {
+  "number": 509,
+  "name": "全家便利商店",
+  "address": "424臺中市和平區中正路88號",
+  "latitude": 24.2540053,
+  "longitude": 121.2523565,
+  "note": "",
+  "district": "和平"
+ }
+]

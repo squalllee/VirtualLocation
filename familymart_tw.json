@@ -1,0 +1,30 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-10T05:36:00Z",
+    "timestamp_areas_base": "2026-11-10T00:20:26Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4344035722,
+  "lat": 22.6108997,
+  "lon": 120.5696375,
+  "tags": {
+    "amenity": "drinking_water",
+    "brand": "全家",
+    "description": "內埔鄉立圖書館 位於一樓電梯旁",
+    "hot_water": "yes",
+    "iced_water": "yes",
+    "indoor": "yes",
+    "level": "1",
+    "opening_hours": "Su-Sa 08:00-22:00",
+    "warm_water": "yes"
+  }
+}
+
+  ]
+}

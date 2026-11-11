@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>全家 門市走訪</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><link rel="stylesheet" href="style.css">
+<header><span>VIRTUAL LOCATION / 全家</span><h1 id="heading">全家 門市走訪</h1><p id="originName"></p></header>
+<main><aside><section><label>縣市 <select id="city"></select></label><p>切換縣市會清除走訪進度；已連線的定位維持原位。</p></section><section><h2>裝置</h2><button id="scan">掃描</button><select id="device"></select><label>出發點緯度 <input id="originLat" type="number" min="-90" max="90" step="any" required></label><label>出發點經度 <input id="originLon" type="number" min="-180" max="180" step="any" required></label><button id="connect">連線至輸入的出發點</button><p>連線時會將模擬定位設至上述座標。</p><p id="scanStatus"></p></section>
+<section><h2>下一個目的地</h2><label>分店編號 <input id="number" type="number" min="1" max="509" value="1"></label><button id="next">前往指定分店</button><button id="pause">停下</button><p>停留時可按 ↑ ↓ ← → 微調位置</p></section>
+<section><label>移動速度 km/h <input id="speed" type="number" min="0.1" max="120" step="0.1" value="19"></label><button id="speedApply">套用速度</button><label>通知 email <input id="email" type="email" value="javamagic@gmail.com"></label><button id="emailApply">套用通知信箱</button><p id="mail"></p></section>
+<button id="exit">恢復真實定位並結束</button><p id="status" role="status"></p><p id="error" role="alert"></p><p id="position"></p><p id="progress"></p></aside><div id="map"></div><section class="stores"><h2>分店行程</h2><ol id="stores"></ol></section></main>
+<dialog id="arrival"><h2 id="arrivalTitle"></h2><p id="arrivalNote"></p><label>下一站編號 <input id="arrivalNumber" type="number" min="1" max="509"></label><button id="arrivalNext">前往所選分店</button><button id="stay">留在此處</button></dialog>
+<script src="/eel.js"></script><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="app.js"></script></html>
